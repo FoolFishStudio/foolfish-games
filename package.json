@@ -1,0 +1,29 @@
+{
+  "name": "foolfish-games-mcp",
+  "version": "1.0.0",
+  "description": "Official FoolFish Games Global Catalog & Zero-Dependency Read-Only Model Context Protocol (MCP) Discovery Bridge",
+  "type": "module",
+  "bin": {
+    "foolfish-games-mcp": "./mcp/stdio-bridge.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FoolFishStudio/foolfish-games.git"
+  },
+  "homepage": "https://foolfishgames.com/ai-game-tools/mcp/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browser-games",
+    "webgl",
+    "threejs",
+    "anomaly-horror",
+    "indie-games",
+    "html5-games",
+    "foolfish-games"
+  ],
+  "license": "MIT"
+}

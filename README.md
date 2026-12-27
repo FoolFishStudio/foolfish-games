@@ -1,0 +1,96 @@
+# 🐟 FoolFish Games — Official Global Browser Game Catalog, Showcase & MCP Server
+
+[![Play on FoolFishGames.com](https://img.shields.io/badge/Play_Instantly-FoolFishGames.com-f59e0b?style=for-the-badge)](https://foolfishgames.com/)
+[![Interactive Showcase](https://img.shields.io/badge/Interactive_Gallery-GitHub_Pages-10b981?style=for-the-badge)](https://foolfishstudio.github.io/foolfish-games/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable_HTTP_Live-38bdf8?style=for-the-badge)](https://foolfishgames.com/ai-game-tools/mcp/)
+
+**Languages:** **English** · [日本語 (`README.ja.md`)](./README.ja.md) · [繁體中文 (`README.zh-TW.md`)](./README.zh-TW.md) · [한국어 (`README.ko.md`)](./README.ko.md) · [Español (`README.es.md`)](./README.es.md)
+
+> **FoolFish Games** ([foolfishgames.com](https://foolfishgames.com/)) is an independent studio portal publishing **46+ instant-play 3D physics, 3-minute anomaly horror, life-slot simulation, historical probability gacha, and zero-camera Bayesian deduction browser games** — playable immediately on desktop & mobile browsers with **zero downloads, zero login wall, and 0% pay-to-win**.
+
+---
+
+## 🖼️ Featured Flagship Visuals (Click to Play Instantly)
+
+| [![](https://foolfishgames.com/og/card/en/human-customers-only.jpg)](https://foolfishgames.com/game/human-customers-only/) | [![](https://foolfishgames.com/og/card/ja/tofu-dodge.jpg)](https://foolfishgames.com/ja/game/tofu-dodge/) |
+| :---: | :---: |
+| **[Human Customers Only](https://foolfishgames.com/game/human-customers-only/)** — Midnight Convenience Store Anomaly Horror ([JA](https://foolfishgames.com/ja/game/human-customers-only/) · [繁中](https://foolfishgames.com/zh-hant/game/human-customers-only/) · [KO](https://foolfishgames.com/ko/game/human-customers-only/)) | **[Tofu Dodge (斬撃豆腐)](https://foolfishgames.com/game/tofu-dodge/)** — 300 cm Chef Cleaver Survival ([JA](https://foolfishgames.com/ja/game/tofu-dodge/) · [繁中](https://foolfishgames.com/zh-hant/game/tofu-dodge/) · [KO](https://foolfishgames.com/ko/game/tofu-dodge/)) |
+| [![](https://foolfishgames.com/og/card/en/of-all-things.jpg)](https://foolfishgames.com/game/of-all-things/) | [![](https://foolfishgames.com/og/card/en/ice-cut.jpg)](https://foolfishgames.com/game/ice-cut/) |
+| **[Of All Things](https://foolfishgames.com/game/of-all-things/)** — 69,888 Playable 3D Mini-Game Gacha ([JA](https://foolfishgames.com/ja/game/of-all-things/) · [繁中](https://foolfishgames.com/zh-hant/game/of-all-things/) · [KO](https://foolfishgames.com/ko/game/of-all-things/)) | **[Where Do You Cut the Ice?](https://foolfishgames.com/game/ice-cut/)** — 3-Cut Whiskey Glass Physics Puzzle ([JA](https://foolfishgames.com/ja/game/ice-cut/) · [繁中](https://foolfishgames.com/zh-hant/game/ice-cut/) · [KO](https://foolfishgames.com/ko/game/ice-cut/)) |
+
+---
+
+## 🎮 Top 16 FoolFish Originals Matrix (Multi-Locale Direct Links)
+
+| # | Game Title | Genre / Spotlight | Verifiable Mechanics | Direct Play (0 Redirects) |
+| ---: | :--- | :--- | :--- | :--- |
+| 1 | **[Human Customers Only](https://foolfishgames.com/game/human-customers-only/)**<br/>`人間のお客様に限ります` · `僅限人類顧客` | Top Viral · Anomaly Horror | 12:00 AM–5:00 AM solo convenience store shift. Check floor shadows, CCTV glitches, blank-nametag traps, and the creaking back door across 6 endings. | [EN](https://foolfishgames.com/game/human-customers-only/) · [JA](https://foolfishgames.com/ja/game/human-customers-only/) · [繁中](https://foolfishgames.com/zh-hant/game/human-customers-only/) · [KO](https://foolfishgames.com/ko/game/human-customers-only/) · [ES](https://foolfishgames.com/es/game/human-customers-only/) · [PT](https://foolfishgames.com/pt/game/human-customers-only/) |
+| 2 | **[Tofu Dodge](https://foolfishgames.com/game/tofu-dodge/)**<br/>`斬撃豆腐` · `斬擊豆腐` | #1 Japan Search · 3D Blade Survival | Sprint across a 300 cm (9'10") midnight cutting board while dodging the Chef's high-speed cleaver combos. Drop below 10% mass and you're miso soup. | [EN](https://foolfishgames.com/game/tofu-dodge/) · [JA](https://foolfishgames.com/ja/game/tofu-dodge/) · [繁中](https://foolfishgames.com/zh-hant/game/tofu-dodge/) · [KO](https://foolfishgames.com/ko/game/tofu-dodge/) · [ES](https://foolfishgames.com/es/game/tofu-dodge/) · [PT](https://foolfishgames.com/pt/game/tofu-dodge/) |
+| 3 | **[Where Do You Cut the Ice?](https://foolfishgames.com/game/ice-cut/)**<br/>`この氷、どこで切る？` · `這塊冰從哪裡切？` | 3-Cut 3D Physics Puzzle | Slice a suspended hexagonal ice block in exactly 3 cuts so the falling chunks settle cleanly inside the whiskey glass (95% Clear / 96.5% Master + Daily JST puzzle). | [EN](https://foolfishgames.com/game/ice-cut/) · [JA](https://foolfishgames.com/ja/game/ice-cut/) · [繁中](https://foolfishgames.com/zh-hant/game/ice-cut/) · [KO](https://foolfishgames.com/ko/game/ice-cut/) · [ES](https://foolfishgames.com/es/game/ice-cut/) · [PT](https://foolfishgames.com/pt/game/ice-cut/) |
+| 4 | **[Of All Things — 3D Game Gacha](https://foolfishgames.com/game/of-all-things/)**<br/>`よりによって — 3Dゲームガチャ` · `偏偏 — 3D 遊戲扭蛋機` | 69,888 Playable 3D Capsules | 4-reel slot machine (Who × Where × Rule × Twist) generating 69,888 genuinely playable 3D mini-games across 13 rulesets with 1-click same-capsule friend duels. | [EN](https://foolfishgames.com/game/of-all-things/) · [JA](https://foolfishgames.com/ja/game/of-all-things/) · [繁中](https://foolfishgames.com/zh-hant/game/of-all-things/) · [KO](https://foolfishgames.com/ko/game/of-all-things/) · [ES](https://foolfishgames.com/es/game/of-all-things/) · [PT](https://foolfishgames.com/pt/game/of-all-things/) |
+| 5 | **[The Last Elevator (50F)](https://foolfishgames.com/game/fiftieth-floor/)**<br/>`最後のエレベーター` · `最後一部電梯` | 3-Min 50F Elevator Horror | Descend from 50F to 1F with one CLOSE button. Rescue up to 15 real human survivors while slamming the doors on 5 classes of disguised mimics. | [EN](https://foolfishgames.com/game/fiftieth-floor/) · [JA](https://foolfishgames.com/ja/game/fiftieth-floor/) · [繁中](https://foolfishgames.com/zh-hant/game/fiftieth-floor/) · [KO](https://foolfishgames.com/ko/game/fiftieth-floor/) · [ES](https://foolfishgames.com/es/game/fiftieth-floor/) · [PT](https://foolfishgames.com/pt/game/fiftieth-floor/) |
+| 6 | **[Crash the Cymbals at Will](https://foolfishgames.com/game/cymbal-clash/)**<br/>`オーケストラで好きなときにシンバルを鳴らそう` · `在管弦樂團裡想敲鈸就敲鈸` | 3D Orchestra Rhythm Comedy | 7 Three.js 3D symphony stages: sneak chaotic cymbal crashes behind the Maestro's back, catch flying batons, and defeat the 3-phase Organ King. | [EN](https://foolfishgames.com/game/cymbal-clash/) · [JA](https://foolfishgames.com/ja/game/cymbal-clash/) · [繁中](https://foolfishgames.com/zh-hant/game/cymbal-clash/) · [KO](https://foolfishgames.com/ko/game/cymbal-clash/) · [ES](https://foolfishgames.com/es/game/cymbal-clash/) · [PT](https://foolfishgames.com/pt/game/cymbal-clash/) |
+| 7 | **[Runaway Mochi](https://foolfishgames.com/game/runaway-mochi/)**<br/>`にげもち` · `逃跑年糕` | 108-Mallet 3D Mortar Survival | Survive 70 seconds and 108 giant wooden mallet strikes inside a 3D mortar across 7 waves — including the double-feint 108th strike — to become flawless Kagami Mochi. | [EN](https://foolfishgames.com/game/runaway-mochi/) · [JA](https://foolfishgames.com/ja/game/runaway-mochi/) · [繁中](https://foolfishgames.com/zh-hant/game/runaway-mochi/) · [KO](https://foolfishgames.com/ko/game/runaway-mochi/) · [ES](https://foolfishgames.com/es/game/runaway-mochi/) · [PT](https://foolfishgames.com/pt/game/runaway-mochi/) |
+| 8 | **[Exam Rampage](https://foolfishgames.com/game/exam-rampage/)**<br/>`共通テスト、暴れてもいい。` · `考場暴走` | Dual-Mode 3D Exam & Brawl | Solve a real 20-question 7-subject exam (with voiced English Listening) OR click Leave Seat to flip desks and fight the Giant Boss Proctor with 7 stationery skills. | [EN](https://foolfishgames.com/game/exam-rampage/) · [JA](https://foolfishgames.com/ja/game/exam-rampage/) · [繁中](https://foolfishgames.com/zh-hant/game/exam-rampage/) · [KO](https://foolfishgames.com/ko/game/exam-rampage/) · [ES](https://foolfishgames.com/es/game/exam-rampage/) · [PT](https://foolfishgames.com/pt/game/exam-rampage/) |
+| 9 | **[Metal Gear Santa: Operation Silent Night](https://foolfishgames.com/game/metal-gear-santa/)**<br/>`メタルギア・サンタ：聖夜潜入作戦` · `合金聖誕老人：平安夜潛行` | 8-Stage 3D Tactical Stealth | 8 BabylonJS 3D stealth comedy stages from suburban chimneys to the White House & Area 51 Hangar 18, complete with Soliton radar, Codec 140.85, and BIG BOSS CLAUS rank. | [EN](https://foolfishgames.com/game/metal-gear-santa/) · [JA](https://foolfishgames.com/ja/game/metal-gear-santa/) · [繁中](https://foolfishgames.com/zh-hant/game/metal-gear-santa/) · [KO](https://foolfishgames.com/ko/game/metal-gear-santa/) · [ES](https://foolfishgames.com/es/game/metal-gear-santa/) · [PT](https://foolfishgames.com/pt/game/metal-gear-santa/) |
+| 10 | **[Christmas Eve Courier](https://foolfishgames.com/game/christmas-eve-courier/)**<br/>`聖夜の郵便屋さん` · `平安夜郵差` | Cozy Sleigh Flight & Sealed Letters | 5 picture-book winter nights + Daily Rooftops + music-box soundtrack, unlocking 30 reply letters, the North Star true ending, and wax-sealed shareable wish letters. | [EN](https://foolfishgames.com/game/christmas-eve-courier/) · [JA](https://foolfishgames.com/ja/game/christmas-eve-courier/) · [繁中](https://foolfishgames.com/zh-hant/game/christmas-eve-courier/) · [KO](https://foolfishgames.com/ko/game/christmas-eve-courier/) · [ES](https://foolfishgames.com/es/game/christmas-eve-courier/) · [PT](https://foolfishgames.com/pt/game/christmas-eve-courier/) |
+| 11 | **[1 in 100 Billion](https://foolfishgames.com/game/1-in-100-billion/)**<br/>`1000億分の1` · `1000 億分之一` | 100B Historical Humanity Gacha | Draw real historical icons and everyday souls weighted across ~100 billion humans who ever lived, featuring 89 era packs, 17 languages, and sealed card gifting. | [EN](https://foolfishgames.com/game/1-in-100-billion/) · [JA](https://foolfishgames.com/ja/game/1-in-100-billion/) · [繁中](https://foolfishgames.com/zh-hant/game/1-in-100-billion/) · [KO](https://foolfishgames.com/ko/game/1-in-100-billion/) · [ES](https://foolfishgames.com/es/game/1-in-100-billion/) · [PT](https://foolfishgames.com/pt/game/1-in-100-billion/) |
+| 12 | **[What You Unconsciously Want](https://foolfishgames.com/game/mind-quiz/)**<br/>`無意識にしたいこと` · `無意識想做的事` | 8-Ending Psychological Dossier | 20+ rapid intuitive questions peering beneath conscious answers into 8 psychological horror/diagnostic endings and an evolving title-screen silhouette. | [EN](https://foolfishgames.com/game/mind-quiz/) · [JA](https://foolfishgames.com/ja/game/mind-quiz/) · [繁中](https://foolfishgames.com/zh-hant/game/mind-quiz/) · [KO](https://foolfishgames.com/ko/game/mind-quiz/) · [ES](https://foolfishgames.com/es/game/mind-quiz/) · [PT](https://foolfishgames.com/pt/game/mind-quiz/) |
+| 13 | **[Claim Your Country](https://foolfishgames.com/game/claim-your-country/)**<br/>`世界地図・国盗り合戦` · `世界地圖領土爭奪戰` | 235-Country Live 3D Globe War | 100% No-Pay-to-Win live 3D globe territory war across 235 countries with strict 8-CPS fair-play cap, 1.25x homeland reclaim bonus, and 6-hour Alien Boss invasions. | [EN](https://foolfishgames.com/game/claim-your-country/) · [JA](https://foolfishgames.com/ja/game/claim-your-country/) · [繁中](https://foolfishgames.com/zh-hant/game/claim-your-country/) · [KO](https://foolfishgames.com/ko/game/claim-your-country/) · [ES](https://foolfishgames.com/es/game/claim-your-country/) · [PT](https://foolfishgames.com/pt/game/claim-your-country/) |
+| 14 | **[Guess Your Height](https://foolfishgames.com/game/guess-your-height/)**<br/>`あなたの身長を当てます` · `我知道你多高` | 0-Camera Bayesian Deduction | Zero camera, zero permissions: pinpoints your real height (80–215 cm) using 20-country priors and everyday ergonomic clues (door handles, subway straps, counters). | [EN](https://foolfishgames.com/game/guess-your-height/) · [JA](https://foolfishgames.com/ja/game/guess-your-height/) · [繁中](https://foolfishgames.com/zh-hant/game/guess-your-height/) · [KO](https://foolfishgames.com/ko/game/guess-your-height/) · [ES](https://foolfishgames.com/es/game/guess-your-height/) · [PT](https://foolfishgames.com/pt/game/guess-your-height/) |
+| 15 | **[Half Price Sticker Rush](https://foolfishgames.com/game/half-price-sticker/)**<br/>`半額シール貼ります` · `超市半價貼紙大作戰` | 20:00 Supermarket Markdown Arcade | 20:00 F•MART markdown frenzy: bait eager 3D shoppers with ≥0.28s NICE FEINT! slides, chain x10 combos across sashimi & bento boxes, and print F-CAM receipts. | [EN](https://foolfishgames.com/game/half-price-sticker/) · [JA](https://foolfishgames.com/ja/game/half-price-sticker/) · [繁中](https://foolfishgames.com/zh-hant/game/half-price-sticker/) · [KO](https://foolfishgames.com/ko/game/half-price-sticker/) · [ES](https://foolfishgames.com/es/game/half-price-sticker/) · [PT](https://foolfishgames.com/pt/game/half-price-sticker/) |
+| 16 | **[Wealth Life Slot](https://foolfishgames.com/game/okuribito-slot/)**<br/>`億り人スロット` · `億萬富翁炒股人生拉霸` | 20-Year Stock Life Slot Sim | Spin through 20 years of macro stock cycles modeled on 74 historical regimes (1952–2025), balancing 2x margin leverage against Black Swan ruin. | [EN](https://foolfishgames.com/game/okuribito-slot/) · [JA](https://foolfishgames.com/ja/game/okuribito-slot/) · [繁中](https://foolfishgames.com/zh-hant/game/okuribito-slot/) · [KO](https://foolfishgames.com/ko/game/okuribito-slot/) · [ES](https://foolfishgames.com/es/game/okuribito-slot/) · [PT](https://foolfishgames.com/pt/game/okuribito-slot/) |
+
+### Curated Genre Hubs
+- 🕯️ **[3-Minute Anomaly & Psychological Horror Browser Games](https://foolfishgames.com/anomaly-horror-browser-games/)** (*Exit 8 / Observation Duty style instant web horror*)
+- 🧊 **[3D Physics & Comedy Arcade Browser Games](https://foolfishgames.com/3d-physics-browser-games/)** (*Three.js & BabylonJS instant physics challenges*)
+- 🧠 **[2-Minute Zero-Camera AI Deduction & Quick Break Games](https://foolfishgames.com/quick-deduction-break-games/)** (*Bayesian height & location mind-readers with 0 permissions*)
+- 🎄 **[Holiday & Party Browser Games Collection](https://foolfishgames.com/christmas-holiday-games/)** (*Cozy winter flights, tactical Santa stealth & 3D hex factory automation*)
+
+---
+
+## 🤖 Official Model Context Protocol (MCP) Discovery Server (`com.foolfishgames/games`)
+
+FoolFish Games provides a **free, public, stateless, read-only MCP server** (`POST https://foolfishgames.com/mcp`) requiring **no API key and no registration**, plus a zero-dependency Node.js `>=18` stdio bridge in [`./mcp/stdio-bridge.mjs`](./mcp/stdio-bridge.mjs).
+
+### Option A — Direct Streamable HTTP (Claude Code, VS Code, Cursor, Antigravity, Windsurf)
+```json
+{
+  "mcpServers": {
+    "foolfish-games": {
+      "url": "https://foolfishgames.com/mcp"
+    }
+  }
+}
+```
+
+### Option B — Stdio Bridge via `npx` (Zero Install, Node.js 18+)
+```json
+{
+  "mcpServers": {
+    "foolfish-games": {
+      "command": "npx",
+      "args": ["-y", "github:FoolFishStudio/foolfish-games"]
+    }
+  }
+}
+```
+
+### Available Read-Only Tools (5)
+1. `search_games` — Search published full-launch browser games by query, category, device (`desktop` / `mobile` / `tablet`), and tags.
+2. `get_game` — Fetch full game metadata, controls, verifiable mechanics, localized play URLs, and official walkthrough guide links.
+3. `recommend_games` — Match player mood/time-budget constraints (e.g. *"3-minute anomaly horror like Exit 8 with no download"* or *"funny Japanese 3D physics game on mobile"*) with factual explanations.
+4. `search_guides` — Search official FoolFish strategy guides and mechanics breakdowns.
+5. `get_guide` — Retrieve structured sections and tips for any published game guide.
+
+### Machine-Readable AI / LLM Discovery Endpoints
+- Concise LLM Index: [`https://foolfishgames.com/llms.txt`](https://foolfishgames.com/llms.txt)
+- Full Catalog & Mechanics Reference: [`https://foolfishgames.com/llms-full.txt`](https://foolfishgames.com/llms-full.txt)
+- Structured Overseas Flagships JSON: [`./catalog/overseas-flagships.json`](./catalog/overseas-flagships.json)
+- MCP Health Check: [`https://foolfishgames.com/mcp/health`](https://foolfishgames.com/mcp/health)
+
+---
+
+## 📄 License
+
+The catalog metadata, documentation, static showcase template, and MCP stdio bridge script in this repository are released under the [MIT License](./LICENSE). Individual games, artwork, audio, and trademarks hosted on `foolfishgames.com` remain © FoolFish Studio and their respective creators.

@@ -1,0 +1,674 @@
+{
+  "schemaVersion": "1.0.0",
+  "publisher": {
+    "name": "FoolFish Studio",
+    "url": "https://foolfishgames.com/",
+    "github": "https://github.com/FoolFishStudio",
+    "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/",
+    "llmsTxt": "https://foolfishgames.com/llms.txt",
+    "llmsFullTxt": "https://foolfishgames.com/llms-full.txt",
+    "mcpEndpoint": "https://foolfishgames.com/mcp",
+    "mcpHealth": "https://foolfishgames.com/mcp/health"
+  },
+  "locales": {
+    "en": "https://foolfishgames.com/",
+    "ja": "https://foolfishgames.com/ja/",
+    "zh-hant": "https://foolfishgames.com/zh-hant/",
+    "ko": "https://foolfishgames.com/ko/",
+    "es": "https://foolfishgames.com/es/",
+    "pt": "https://foolfishgames.com/pt/"
+  },
+  "curatedHubs": [
+    {
+      "slug": "anomaly-horror-browser-games",
+      "title": "3-Minute Anomaly & Night-Shift Horror Browser Games",
+      "url": "https://foolfishgames.com/anomaly-horror-browser-games/"
+    },
+    {
+      "slug": "3d-physics-browser-games",
+      "title": "3D Physics & Absurd Comedy Browser Games",
+      "url": "https://foolfishgames.com/3d-physics-browser-games/"
+    },
+    {
+      "slug": "quick-deduction-break-games",
+      "title": "2-Minute Zero-Camera AI Deduction & Quick Break Games",
+      "url": "https://foolfishgames.com/quick-deduction-break-games/"
+    },
+    {
+      "slug": "christmas-holiday-games",
+      "title": "Holiday & New Year Party Browser Games",
+      "url": "https://foolfishgames.com/christmas-holiday-games/"
+    },
+    {
+      "slug": "originals",
+      "title": "FoolFish Studio Originals Collection",
+      "url": "https://foolfishgames.com/originals/"
+    }
+  ],
+  "flagshipGames": [
+    {
+      "slug": "human-customers-only",
+      "category": "horror",
+      "badge": "Top Viral · Anomaly Horror",
+      "shortPath": "/human",
+      "titles": {
+        "en": "Human Customers Only",
+        "ja": "人間のお客様に限ります",
+        "zh-hant": "僅限人類顧客",
+        "ko": "인간 손님만 받습니다",
+        "es": "Solo Clientes Humanos",
+        "pt": "Apenas Clientes Humanos"
+      },
+      "descriptions": {
+        "en": "12:00 AM–5:00 AM solo convenience store shift. Check floor shadows, CCTV glitches, blank-nametag traps, and the creaking back door across 6 endings.",
+        "ja": "深夜0時〜朝5時のワンオペコンビニ異変ホラー。影・防犯カメラ・背後の扉・名札トリックを見抜き、偽物の客を拒否して朝5時まで生き残れ。",
+        "zh-hant": "凌晨 00:00–05:00 深夜便利商店單人值班恐怖鑑識。檢查影子、監視器異常、空白名牌陷阱與背後冷庫門，撐到天亮解鎖 6 種結局。",
+        "ko": "자정부터 새벽 5시까지 나 홀로 심야 편의점 근무. 그림자, CCTV 노이즈, 빈 명찰 함정과 뒷문을 감시하며 도플갱어를 걸러내세요.",
+        "es": "Turno nocturno de 12 AM a 5 AM en una tienda de conveniencia. Revisa sombras, cámaras CCTV y la puerta trasera para detectar impostores.",
+        "pt": "Turno da madrugada das 00h às 05h. Verifique sombras, câmeras CCTV e a porta dos fundos para barrar doppelgängers antes do amanhecer."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/human-customers-only/",
+        "ja": "https://foolfishgames.com/ja/game/human-customers-only/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/human-customers-only/",
+        "ko": "https://foolfishgames.com/ko/game/human-customers-only/",
+        "es": "https://foolfishgames.com/es/game/human-customers-only/",
+        "pt": "https://foolfishgames.com/pt/game/human-customers-only/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/human-customers-only-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/human-customers-only.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/human-customers-only.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/human-customers-only.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/human-customers-only.jpg",
+        "es": "https://foolfishgames.com/og/card/es/human-customers-only.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/human-customers-only.jpg"
+      }
+    },
+    {
+      "slug": "tofu-dodge",
+      "category": "physics",
+      "badge": "#1 Japan Search · 3D Blade Survival",
+      "shortPath": "/tofu",
+      "titles": {
+        "en": "Tofu Dodge",
+        "ja": "斬撃豆腐",
+        "zh-hant": "斬擊豆腐",
+        "ko": "참격 두부 · Tofu Dodge",
+        "es": "Tofu Dodge",
+        "pt": "Tofu Dodge"
+      },
+      "descriptions": {
+        "en": "Sprint across a 300 cm (9'10\") midnight cutting board while dodging the Chef's high-speed cleaver combos. Drop below 10% mass and you're miso soup.",
+        "ja": "全長300cmの巨大まな板の上で料理長の高速包丁コンボをかわす3Dアクション。残量10%未満で即・味噌汁行き！区間練習＆世界ランキング対応。",
+        "zh-hant": "在 300 公分巨型砧板上閃躲主廚高速刀路連擊！體積低於 10% 直接被拍成味噌湯，支援死亡區間特訓與全球排行榜。",
+        "ko": "300cm 거대 도마 위에서 셰프의 초고속 식칼 콤보를 피하는 3D 생존 액션! 잔량 10% 미만이면 즉시 된장국행!",
+        "es": "Cruza una tabla de cortar de 300 cm esquivando los cuchillazos del chef antes de terminar convertido en sopa de miso.",
+        "pt": "Atravesse uma tábua de 300 cm desviando dos golpes de cutelo do chef antes de virar sopa de missô."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/tofu-dodge/",
+        "ja": "https://foolfishgames.com/ja/game/tofu-dodge/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/tofu-dodge/",
+        "ko": "https://foolfishgames.com/ko/game/tofu-dodge/",
+        "es": "https://foolfishgames.com/es/game/tofu-dodge/",
+        "pt": "https://foolfishgames.com/pt/game/tofu-dodge/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/tofu-dodge-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/tofu-dodge.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/tofu-dodge.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/tofu-dodge.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/tofu-dodge.jpg",
+        "es": "https://foolfishgames.com/og/card/es/tofu-dodge.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/tofu-dodge.jpg"
+      }
+    },
+    {
+      "slug": "ice-cut",
+      "category": "physics",
+      "badge": "3-Cut 3D Physics Puzzle",
+      "shortPath": "/ice",
+      "titles": {
+        "en": "Where Do You Cut the Ice?",
+        "ja": "この氷、どこで切る？",
+        "zh-hant": "這塊冰從哪裡切？",
+        "ko": "이 얼음, 어디를 자를까?",
+        "es": "¿Dónde Cortas el Hielo?",
+        "pt": "Onde Cortar o Gelo?"
+      },
+      "descriptions": {
+        "en": "Slice a suspended hexagonal ice block in exactly 3 cuts so the falling chunks settle cleanly inside the whiskey glass (95% Clear / 96.5% Master + Daily JST puzzle).",
+        "ja": "巨大な六角氷をたった3刀でカットし、ウイスキーグラスに95%以上ぴったり収める3D物理バーテンダーパズル。毎日0時更新デイリー杯対応。",
+        "zh-hant": "只用三刀切割懸空六角冰塊，讓碎冰完美落入威士忌酒杯（95% 過關 / 96.5% 大師級），支援每日挑戰榜。",
+        "ko": "거대한 육각 얼음을 단 3번 잘라 위스키 잔에 95% 이상 완벽히 채우는 3D 물리 바텐더 퍼즐.",
+        "es": "Corta un bloque de hielo hexagonal en solo 3 tajos para que encaje perfectamente dentro del vaso de whisky.",
+        "pt": "Corte um bloco de gelo hexagonal em apenas 3 golpes para encaixar perfeitamente no copo de uísque."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/ice-cut/",
+        "ja": "https://foolfishgames.com/ja/game/ice-cut/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/ice-cut/",
+        "ko": "https://foolfishgames.com/ko/game/ice-cut/",
+        "es": "https://foolfishgames.com/es/game/ice-cut/",
+        "pt": "https://foolfishgames.com/pt/game/ice-cut/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/ice-cut-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/ice-cut.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/ice-cut.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/ice-cut.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/ice-cut.jpg",
+        "es": "https://foolfishgames.com/og/card/es/ice-cut.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/ice-cut.jpg"
+      }
+    },
+    {
+      "slug": "of-all-things",
+      "category": "gacha",
+      "badge": "69,888 Playable 3D Capsules",
+      "shortPath": "/ofall",
+      "titles": {
+        "en": "Of All Things — 3D Game Gacha",
+        "ja": "よりによって — 3Dゲームガチャ",
+        "zh-hant": "偏偏 — 3D 遊戲扭蛋機",
+        "ko": "하필이면 — 3D 게임 가챠",
+        "es": "De Todas las Cosas · Gacha 3D",
+        "pt": "Logo Isso! · Gacha 3D"
+      },
+      "descriptions": {
+        "en": "4-reel slot machine (Who × Where × Rule × Twist) generating 69,888 genuinely playable 3D mini-games across 13 rulesets with 1-click same-capsule friend duels.",
+        "ja": "「誰が×どこで×何を×どうする」の4リールで69,888通りの遊べる3Dミニゲームを即生成！13種のルールと同一カプセル対戦に対応。",
+        "zh-hant": "「誰 × 在哪 × 做什麼 × 荒誕變數」四軸拉霸即時生成 69,888 款真正可玩的 3D 微型遊戲，支援同顆扭蛋好友單挑。",
+        "ko": "누가 × 어디서 × 무엇을 × 변칙 4릴 조합으로 즉시 플레이 가능한 69,888가지 3D 미니게임을 생성하는 카오스 가챠.",
+        "es": "Máquina gacha de 4 rodillos que genera 69.888 minijuegos 3D jugables al instante con duelos de misma cápsula.",
+        "pt": "Máquina gacha de 4 rolos que gera 69.888 minijogos 3D jogáveis na hora com duelo da mesma cápsula."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/of-all-things/",
+        "ja": "https://foolfishgames.com/ja/game/of-all-things/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/of-all-things/",
+        "ko": "https://foolfishgames.com/ko/game/of-all-things/",
+        "es": "https://foolfishgames.com/es/game/of-all-things/",
+        "pt": "https://foolfishgames.com/pt/game/of-all-things/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/of-all-things-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/of-all-things.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/of-all-things.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/of-all-things.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/of-all-things.jpg",
+        "es": "https://foolfishgames.com/og/card/es/of-all-things.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/of-all-things.jpg"
+      }
+    },
+    {
+      "slug": "fiftieth-floor",
+      "category": "horror",
+      "badge": "3-Min 50F Elevator Horror",
+      "shortPath": "/50f",
+      "titles": {
+        "en": "The Last Elevator (50F)",
+        "ja": "最後のエレベーター",
+        "zh-hant": "最後一部電梯",
+        "ko": "마지막 엘리베이터",
+        "es": "El Último Ascensor",
+        "pt": "O Último Elevador"
+      },
+      "descriptions": {
+        "en": "Descend from 50F to 1F with one CLOSE button. Rescue up to 15 real human survivors while slamming the doors on 5 classes of disguised mimics.",
+        "ja": "50階から地上1階へ脱出する3分間ワンボタン異変ホラー。5種類の擬態モンスターを締め出し、生存者15人を救出せよ。",
+        "zh-hant": "從 50 樓迫降至 1 樓的單鍵電梯異常恐怖遊戲。在門全開瞬間辨認 5 類偽人並果斷關門，救出 15 名真實倖存者。",
+        "ko": "50층에서 1층까지 내려가는 3분 엘리베이터 이상현상 공포 게임. 위장한 괴물을 차단하고 생존자 15명을 구출하세요.",
+        "es": "Baja del piso 50 al piso 1 rescatando hasta 15 supervivientes sin dejar entrar a ningún impostor al ascensor.",
+        "pt": "Desça do 50º andar ao térreo resgatando 15 sobreviventes sem deixar nenhuma anomalia entrar no elevador."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/fiftieth-floor/",
+        "ja": "https://foolfishgames.com/ja/game/fiftieth-floor/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/fiftieth-floor/",
+        "ko": "https://foolfishgames.com/ko/game/fiftieth-floor/",
+        "es": "https://foolfishgames.com/es/game/fiftieth-floor/",
+        "pt": "https://foolfishgames.com/pt/game/fiftieth-floor/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/fiftieth-floor-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/fiftieth-floor.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/fiftieth-floor.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/fiftieth-floor.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/fiftieth-floor.jpg",
+        "es": "https://foolfishgames.com/og/card/es/fiftieth-floor.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/fiftieth-floor.jpg"
+      }
+    },
+    {
+      "slug": "cymbal-clash",
+      "category": "physics",
+      "badge": "3D Orchestra Rhythm Comedy",
+      "shortPath": "/cymbal",
+      "titles": {
+        "en": "Crash the Cymbals at Will",
+        "ja": "オーケストラで好きなときにシンバルを鳴らそう",
+        "zh-hant": "在管弦樂團裡想敲鈸就敲鈸",
+        "ko": "오케스트라에서 마음대로 심벌즈 치기",
+        "es": "¡Toca los Platillos Cuando Quieras!",
+        "pt": "Toque os Pratos Quando Quiser!"
+      },
+      "descriptions": {
+        "en": "7 Three.js 3D symphony stages: sneak chaotic cymbal crashes behind the Maestro's back, catch flying batons, and defeat the 3-phase Organ King.",
+        "ja": "指揮者の目を盗んでオーケストラでシンバルを叩きまくる3Dリズムコメディ全7ステージ！飛んでくる指揮棒をキャッチしパイプオルガン魔王を倒せ。",
+        "zh-hant": "全 7 關 3D 交響樂團惡搞節奏動作：趁指揮家轉身狂敲銅鈸、徒手接住飛來的指揮棒，迎戰三階段管風琴魔王。",
+        "ko": "지휘자 몰래 오케스트라 한복판에서 심벌즈를 작렬하는 3D 코미디 리듬 액션 7스테이지!",
+        "es": "7 fases 3D de comedia orquestal: revienta los platillos a espaldas del maestro y derrota al Rey Órgano.",
+        "pt": "7 fases 3D de comédia sinfônica: bata os pratos pelas costas do maestro sem ser expulso do palco."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/cymbal-clash/",
+        "ja": "https://foolfishgames.com/ja/game/cymbal-clash/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/cymbal-clash/",
+        "ko": "https://foolfishgames.com/ko/game/cymbal-clash/",
+        "es": "https://foolfishgames.com/es/game/cymbal-clash/",
+        "pt": "https://foolfishgames.com/pt/game/cymbal-clash/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/cymbal-clash-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/cymbal-clash.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/cymbal-clash.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/cymbal-clash.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/cymbal-clash.jpg",
+        "es": "https://foolfishgames.com/og/card/es/cymbal-clash.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/cymbal-clash.jpg"
+      }
+    },
+    {
+      "slug": "runaway-mochi",
+      "category": "physics",
+      "badge": "108-Mallet 3D Mortar Survival",
+      "shortPath": "/mochi",
+      "titles": {
+        "en": "Runaway Mochi",
+        "ja": "にげもち",
+        "zh-hant": "逃跑年糕",
+        "ko": "떡메치기 대탈출",
+        "es": "Mochi Fugitivo",
+        "pt": "Mochi em Fuga"
+      },
+      "descriptions": {
+        "en": "Survive 70 seconds and 108 giant wooden mallet strikes inside a 3D mortar across 7 waves — including the double-feint 108th strike — to become flawless Kagami Mochi.",
+        "ja": "木臼の中で70秒間・全108打の巨大杵つきをかわし切る3Dサバイバル！拍子木の二段フェイント108打目を乗り越え無傷の鏡餅を目指せ。",
+        "zh-hant": "在 3D 木臼裡撐過 70 秒、閃躲 108 記巨型木槌狂砸（含第 108 槌雙重假動作），挑戰 100% 無瑕鏡餅。",
+        "ko": "3D 절구 안에서 70초 동안 쏟아지는 108번의 거대 떡메치기를 피하고 완벽한 가가미모치가 되어 살아남으세요.",
+        "es": "Sobrevive 70 segundos y 108 mazazos gigantes dentro de un mortero 3D sin quedar aplastado.",
+        "pt": "Sobreviva por 70 segundos a 108 marretadas gigantes dentro do pilão 3D mantendo o mochi redondo."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/runaway-mochi/",
+        "ja": "https://foolfishgames.com/ja/game/runaway-mochi/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/runaway-mochi/",
+        "ko": "https://foolfishgames.com/ko/game/runaway-mochi/",
+        "es": "https://foolfishgames.com/es/game/runaway-mochi/",
+        "pt": "https://foolfishgames.com/pt/game/runaway-mochi/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/runaway-mochi-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/runaway-mochi.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/runaway-mochi.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/runaway-mochi.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/runaway-mochi.jpg",
+        "es": "https://foolfishgames.com/og/card/es/runaway-mochi.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/runaway-mochi.jpg"
+      }
+    },
+    {
+      "slug": "exam-rampage",
+      "category": "physics",
+      "badge": "Dual-Mode 3D Exam & Brawl",
+      "shortPath": "/exam",
+      "titles": {
+        "en": "Exam Rampage",
+        "ja": "共通テスト、暴れてもいい。",
+        "zh-hant": "考場暴走",
+        "ko": "수능장 대폭주 · Exam Rampage",
+        "es": "Caos en el Examen 3D",
+        "pt": "Fúria na Prova 3D"
+      },
+      "descriptions": {
+        "en": "Solve a real 20-question 7-subject exam (with voiced English Listening) OR click Leave Seat to flip desks and fight the Giant Boss Proctor with 7 stationery skills.",
+        "ja": "7科目20問＋英語リスニング音声つきの試験を真面目に解くか、ワンクリック離席で机を蹴散らし7種の文房具スキルで巨大試験監督ボスと戦う3D二刀流ゲーム。",
+        "zh-hant": "乖乖作答 7 科 20 題（含真人英語聽力）拿滿分，或一鍵離席掀桌、用圓規旋風與迴旋尺單挑巨型監考主任！",
+        "ko": "7과목 20문항+영어 듣기 시험을 풀거나, 자리를 박차고 일어나 7가지 학용품 스킬로 거대 감독관 보스를 격파하세요!",
+        "es": "Aprueba el examen de 20 preguntas o levántate del pupitre para luchar en 3D con 7 habilidades de papelería.",
+        "pt": "Resolva a prova de 20 questões ou vire a carteira em uma batalha 3D insana contra o Chefe Fiscal Gigante."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/exam-rampage/",
+        "ja": "https://foolfishgames.com/ja/game/exam-rampage/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/exam-rampage/",
+        "ko": "https://foolfishgames.com/ko/game/exam-rampage/",
+        "es": "https://foolfishgames.com/es/game/exam-rampage/",
+        "pt": "https://foolfishgames.com/pt/game/exam-rampage/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/exam-rampage-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/exam-rampage.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/exam-rampage.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/exam-rampage.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/exam-rampage.jpg",
+        "es": "https://foolfishgames.com/og/card/es/exam-rampage.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/exam-rampage.jpg"
+      }
+    },
+    {
+      "slug": "metal-gear-santa",
+      "category": "physics",
+      "badge": "8-Stage 3D Tactical Stealth",
+      "shortPath": "/mgs",
+      "titles": {
+        "en": "Metal Gear Santa: Operation Silent Night",
+        "ja": "メタルギア・サンタ：聖夜潜入作戦",
+        "zh-hant": "合金聖誕老人：平安夜潛行",
+        "ko": "메탈기어 산타: 성야 잠입 작전",
+        "es": "Metal Gear Santa: Sigilo 3D",
+        "pt": "Metal Gear Santa: Sigilo 3D"
+      },
+      "descriptions": {
+        "en": "8 BabylonJS 3D stealth comedy stages from suburban chimneys to the White House & Area 51 Hangar 18, complete with Soliton radar, Codec 140.85, and BIG BOSS CLAUS rank.",
+        "ja": "一般家庭からホワイトハウス、エリア51まで全8面の3D聖夜ステルス潜入コメディ！ソリトンレーダーと無線140.85を駆使し無警報BIG BOSS CLAUSを目指せ。",
+        "zh-hant": "從郊區煙囪潛入到白宮與 51 區外星機庫的全 8 關 3D 戰術潛行喜劇！搭配雷達、140.85 無線電與零警報 BIG BOSS 評級。",
+        "ko": "교외 주택부터 백악관과 51구역까지 펼쳐지는 8스테이지 3D 산타 스텔스 코미디! 무경보 BIG BOSS CLAUS 등급에 도전하세요.",
+        "es": "8 fases 3D de sigilo táctico navideño desde casas suburbanas hasta la Casa Blanca y el Área 51.",
+        "pt": "8 fases 3D de espionagem tática natalina com radar Soliton, Codec 140.85 e classificação BIG BOSS CLAUS."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/metal-gear-santa/",
+        "ja": "https://foolfishgames.com/ja/game/metal-gear-santa/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/metal-gear-santa/",
+        "ko": "https://foolfishgames.com/ko/game/metal-gear-santa/",
+        "es": "https://foolfishgames.com/es/game/metal-gear-santa/",
+        "pt": "https://foolfishgames.com/pt/game/metal-gear-santa/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/metal-gear-santa-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/metal-gear-santa.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/metal-gear-santa.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/metal-gear-santa.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/metal-gear-santa.jpg",
+        "es": "https://foolfishgames.com/og/card/es/metal-gear-santa.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/metal-gear-santa.jpg"
+      }
+    },
+    {
+      "slug": "christmas-eve-courier",
+      "category": "physics",
+      "badge": "Cozy Sleigh Flight & Sealed Letters",
+      "shortPath": "/courier",
+      "titles": {
+        "en": "Christmas Eve Courier",
+        "ja": "聖夜の郵便屋さん",
+        "zh-hant": "平安夜郵差",
+        "ko": "성야의 우편배달부",
+        "es": "Cartero de Nochebuena",
+        "pt": "Carteiro da Noite Feliz"
+      },
+      "descriptions": {
+        "en": "5 picture-book winter nights + Daily Rooftops + music-box soundtrack, unlocking 30 reply letters, the North Star true ending, and wax-sealed shareable wish letters.",
+        "ja": "絵本のような冬の5夜を駆けるソリ配達アーケード。オルゴール楽曲と30通の返事、北極星トゥルーエンド、封蝋つき手紙シェア機能搭載。",
+        "zh-hant": "暖冬繪本風雪橇飛行街機：穿越 5 個冬夜屋頂收集 30 封回信解鎖北極星真結局，並可寄出真實火漆封蠟悄悄話。",
+        "ko": "동화책 감성의 겨울 밤 지붕 위를 나는 썰매 배달 아케이드. 오르골 선율과 실링왁스 비밀 편지 공유 지원.",
+        "es": "Vuela en trineo por 5 noches invernales ilustradas y envía cartas reales selladas con lacre a tus amigos.",
+        "pt": "Voe de trenó por 5 noites de inverno ilustradas e envie cartas reais seladas com cera no navegador."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/christmas-eve-courier/",
+        "ja": "https://foolfishgames.com/ja/game/christmas-eve-courier/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/christmas-eve-courier/",
+        "ko": "https://foolfishgames.com/ko/game/christmas-eve-courier/",
+        "es": "https://foolfishgames.com/es/game/christmas-eve-courier/",
+        "pt": "https://foolfishgames.com/pt/game/christmas-eve-courier/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/christmas-eve-courier-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/christmas-eve-courier.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/christmas-eve-courier.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/christmas-eve-courier.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/christmas-eve-courier.jpg",
+        "es": "https://foolfishgames.com/og/card/es/christmas-eve-courier.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/christmas-eve-courier.jpg"
+      }
+    },
+    {
+      "slug": "1-in-100-billion",
+      "category": "gacha",
+      "badge": "100B Historical Humanity Gacha",
+      "shortPath": "/100b",
+      "titles": {
+        "en": "1 in 100 Billion",
+        "ja": "1000億分の1",
+        "zh-hant": "1000 億分之一",
+        "ko": "1000억 분의 1",
+        "es": "1 entre 100 Mil Millones",
+        "pt": "1 em 100 Bilhões"
+      },
+      "descriptions": {
+        "en": "Draw real historical icons and everyday souls weighted across ~100 billion humans who ever lived, featuring 89 era packs, 17 languages, and sealed card gifting.",
+        "ja": "人類史約1000億人の確率プールから歴史の偉人や名もなき魂を引き当てる歴史ガチャシム。全89パック・17言語・カード封印ギフト対応。",
+        "zh-hant": "從人類史上千億人口真實機率池中抽取歷史偉人與時代靈魂，收錄 89 款時代卡包、17 種語言與封印贈卡對決。",
+        "ko": "인류사 약 1,000억 명의 실제 확률 풀에서 역사적 위인과 시대의 영혼을 뽑는 역사 확률 가챠 시뮬레이터.",
+        "es": "Simulador gacha histórico basado en los 100 mil millones de seres humanos de la historia con 89 sobres temáticos.",
+        "pt": "Simulador gacha histórico baseado nos 100 bilhões de humanos da história com 89 pacotes de épocas."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/1-in-100-billion/",
+        "ja": "https://foolfishgames.com/ja/game/1-in-100-billion/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/1-in-100-billion/",
+        "ko": "https://foolfishgames.com/ko/game/1-in-100-billion/",
+        "es": "https://foolfishgames.com/es/game/1-in-100-billion/",
+        "pt": "https://foolfishgames.com/pt/game/1-in-100-billion/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/1-in-100-billion-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/1-in-100-billion.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/1-in-100-billion.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/1-in-100-billion.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/1-in-100-billion.jpg",
+        "es": "https://foolfishgames.com/og/card/es/1-in-100-billion.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/1-in-100-billion.jpg"
+      }
+    },
+    {
+      "slug": "mind-quiz",
+      "category": "deduction",
+      "badge": "8-Ending Psychological Dossier",
+      "shortPath": "/quiz",
+      "titles": {
+        "en": "What You Unconsciously Want",
+        "ja": "無意識にしたいこと",
+        "zh-hant": "無意識想做的事",
+        "ko": "무의식적으로 하고 싶은 것",
+        "es": "Lo Que Quieres Inconscientemente",
+        "pt": "O Que Você Quer Inconscientemente"
+      },
+      "descriptions": {
+        "en": "20+ rapid intuitive questions peering beneath conscious answers into 8 psychological horror/diagnostic endings and an evolving title-screen silhouette.",
+        "ja": "直感で答える20問以上の質問から深層心理の本音を暴く心理ホラー診断。全8エンディング＋裏オマケ解禁でタイトル画面が変化。",
+        "zh-hant": "超過 20 道直覺快問快答，窺探表層意識下的真實慾望，收錄 8 種結局、隱藏裏篇與隨結局異變的標題畫面。",
+        "ko": "20개 이상의 직관적인 질문으로 무의식 깊은 곳의 욕망을 파헤치는 심리 호러 진단 (8개 엔딩 + 히든 오마케).",
+        "es": "Test psicológico interactivo de más de 20 preguntas con 8 finales ocultos que transforman la pantalla de título.",
+        "pt": "Teste psicológico interativo com 8 finais secretos que revelam o que o seu inconsciente realmente esconde."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/mind-quiz/",
+        "ja": "https://foolfishgames.com/ja/game/mind-quiz/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/mind-quiz/",
+        "ko": "https://foolfishgames.com/ko/game/mind-quiz/",
+        "es": "https://foolfishgames.com/es/game/mind-quiz/",
+        "pt": "https://foolfishgames.com/pt/game/mind-quiz/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/mind-quiz-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/mind-quiz.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/mind-quiz.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/mind-quiz.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/mind-quiz.jpg",
+        "es": "https://foolfishgames.com/og/card/es/mind-quiz.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/mind-quiz.jpg"
+      }
+    },
+    {
+      "slug": "claim-your-country",
+      "category": "deduction",
+      "badge": "235-Country Live 3D Globe War",
+      "shortPath": "/country",
+      "titles": {
+        "en": "Claim Your Country",
+        "ja": "世界地図・国盗り合戦",
+        "zh-hant": "世界地圖領土爭奪戰",
+        "ko": "세계지도 영토 전쟁",
+        "es": "Conquista el Mapa Mundial",
+        "pt": "Conquiste o Mapa Mundial"
+      },
+      "descriptions": {
+        "en": "100% No-Pay-to-Win live 3D globe territory war across 235 countries with strict 8-CPS fair-play cap, 1.25x homeland reclaim bonus, and 6-hour Alien Boss invasions.",
+        "ja": "世界235カ国がリアルタイムで塗り替わる完全課金要素ゼロの3D地球儀・国盗り合戦！秒間8連打上限＆故郷奪還1.25倍ボーナス搭載。",
+        "zh-hant": "全球 235 國即時同步的零課金 3D 地球儀領土大戰！嚴格 8 CPS 公平手速上限、故鄉奪回 1.25 倍加成與外星魔王入侵。",
+        "ko": "전 세계 235개국이 실시간으로 격돌하는 100% 무과금 3D 지구본 영토 전쟁!",
+        "es": "Guerra mundial multijugador en un globo 3D en vivo con 235 países y 0% pay-to-win.",
+        "pt": "Guerra territorial global ao vivo em globo 3D com 235 países e 100% fair-play sem pay-to-win."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/claim-your-country/",
+        "ja": "https://foolfishgames.com/ja/game/claim-your-country/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/claim-your-country/",
+        "ko": "https://foolfishgames.com/ko/game/claim-your-country/",
+        "es": "https://foolfishgames.com/es/game/claim-your-country/",
+        "pt": "https://foolfishgames.com/pt/game/claim-your-country/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/claim-your-country-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/claim-your-country.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/claim-your-country.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/claim-your-country.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/claim-your-country.jpg",
+        "es": "https://foolfishgames.com/og/card/es/claim-your-country.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/claim-your-country.jpg"
+      }
+    },
+    {
+      "slug": "guess-your-height",
+      "category": "deduction",
+      "badge": "0-Camera Bayesian Deduction",
+      "shortPath": "/game/guess-your-height/",
+      "titles": {
+        "en": "Guess Your Height",
+        "ja": "あなたの身長を当てます",
+        "zh-hant": "我知道你多高",
+        "ko": "당신의 키를 맞힙니다",
+        "es": "Sé Tu Altura",
+        "pt": "Sei Sua Altura"
+      },
+      "descriptions": {
+        "en": "Zero camera, zero permissions: pinpoints your real height (80–215 cm) using 20-country priors and everyday ergonomic clues (door handles, subway straps, counters).",
+        "ja": "カメラ不要・権限ゼロ！日常のちょっとした身体感覚と20カ国統計ベイズ推論だけであなたの身長を1cm単位で言い当てます。",
+        "zh-hant": "零鏡頭、零權限！僅憑日常人體工學細節（地鐵拉環、流理台高度）與貝葉斯推論精準猜出你的真實身高。",
+        "ko": "카메라 권한 제로! 일상 속 인체공학 단서와 베이즈 추론만으로 당신의 실제 키를 1cm 단위로 맞힙니다.",
+        "es": "Sin cámara ni permisos: adivina tu estatura exacta mediante pistas ergonómicas cotidianas e inferencia bayesiana.",
+        "pt": "Sem câmera e sem permissões: adivinha sua altura real usando pistas ergonômicas do dia a dia."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/guess-your-height/",
+        "ja": "https://foolfishgames.com/ja/game/guess-your-height/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/guess-your-height/",
+        "ko": "https://foolfishgames.com/ko/game/guess-your-height/",
+        "es": "https://foolfishgames.com/es/game/guess-your-height/",
+        "pt": "https://foolfishgames.com/pt/game/guess-your-height/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/guess-your-height-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/guess-your-height.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/guess-your-height.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/guess-your-height.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/guess-your-height.jpg",
+        "es": "https://foolfishgames.com/og/card/es/guess-your-height.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/guess-your-height.jpg"
+      }
+    },
+    {
+      "slug": "half-price-sticker",
+      "category": "physics",
+      "badge": "20:00 Supermarket Markdown Arcade",
+      "shortPath": "/sticker",
+      "titles": {
+        "en": "Half Price Sticker Rush",
+        "ja": "半額シール貼ります",
+        "zh-hant": "超市半價貼紙大作戰",
+        "ko": "반값 스티커 붙이기",
+        "es": "¡Rebajas al 50%!",
+        "pt": "Etiquetas 50% OFF!"
+      },
+      "descriptions": {
+        "en": "20:00 F•MART markdown frenzy: bait eager 3D shoppers with ≥0.28s NICE FEINT! slides, chain x10 combos across sashimi & bento boxes, and print F-CAM receipts.",
+        "ja": "夜8時のスーパー半額シール争奪3Dアーケード！0.28秒タメからのフェイント貼りで買い物客をかわし、最大10コンボ＆レシート診断を叩き出せ。",
+        "zh-hant": "晚間八點超市半價貼紙攻防戰！蓄力假動作晃過搶購大媽、達成 10 連擊並印出監視器搞笑收據。",
+        "ko": "밤 8시 마트 반값 스티커 전쟁! 페인트 동작으로 손님들을 제치고 사시미와 도시락에 반값 스티커 콤보를 꽂으세요.",
+        "es": "Frenesí de etiquetas al 50% en el supermercado nocturno: amaga a los compradores 3D y encadena combos x10.",
+        "pt": "Corrida das etiquetas de 50% OFF no supermercado 3D: drible os clientes famintos e faça combos x10."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/half-price-sticker/",
+        "ja": "https://foolfishgames.com/ja/game/half-price-sticker/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/half-price-sticker/",
+        "ko": "https://foolfishgames.com/ko/game/half-price-sticker/",
+        "es": "https://foolfishgames.com/es/game/half-price-sticker/",
+        "pt": "https://foolfishgames.com/pt/game/half-price-sticker/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/half-price-sticker-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/half-price-sticker.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/half-price-sticker.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/half-price-sticker.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/half-price-sticker.jpg",
+        "es": "https://foolfishgames.com/og/card/es/half-price-sticker.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/half-price-sticker.jpg"
+      }
+    },
+    {
+      "slug": "okuribito-slot",
+      "category": "gacha",
+      "badge": "20-Year Stock Life Slot Sim",
+      "shortPath": "/game/okuribito-slot/",
+      "titles": {
+        "en": "Wealth Life Slot",
+        "ja": "億り人スロット",
+        "zh-hant": "億萬富翁炒股人生拉霸",
+        "ko": "부자 인생 슬롯",
+        "es": "Tragaperras de la Fortuna",
+        "pt": "Caça-níqueis da Fortuna"
+      },
+      "descriptions": {
+        "en": "Spin through 20 years of macro stock cycles modeled on 74 historical regimes (1952–2025), balancing 2x margin leverage against Black Swan ruin.",
+        "ja": "1952〜2025年の実在相場74局面をベースにした20年間株式投資×人生スロット！信用2倍レバレッジと暴落回避で億り人を目指せ。",
+        "zh-hant": "取材 1952–2025 真實股市週期的 20 年投資人生拉霸，在兩倍融資槓桿與黑天鵝股災間衝擊億萬身家。",
+        "ko": "20년 주식 사이클과 레버리지 위기를 돌파해 억만장자에 도전하는 인생 슬롯 시뮬레이터.",
+        "es": "Simulador de vida bursátil de 20 años inspirado en 74 ciclos históricos reales del mercado.",
+        "pt": "Simulador de 20 anos na bolsa de valores com ciclos históricos reais e alavancagem."
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/okuribito-slot/",
+        "ja": "https://foolfishgames.com/ja/game/okuribito-slot/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/okuribito-slot/",
+        "ko": "https://foolfishgames.com/ko/game/okuribito-slot/",
+        "es": "https://foolfishgames.com/es/game/okuribito-slot/",
+        "pt": "https://foolfishgames.com/pt/game/okuribito-slot/"
+      },
+      "guideUrl": "https://foolfishgames.com/blog/okuribito-slot-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/okuribito-slot.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/okuribito-slot.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/okuribito-slot.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/okuribito-slot.jpg",
+        "es": "https://foolfishgames.com/og/card/es/okuribito-slot.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/okuribito-slot.jpg"
+      }
+    }
+  ]
+}

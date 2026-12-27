@@ -1,0 +1,31 @@
+# 🐟 FoolFish Games — Catálogo Oficial de Juegos de Navegador 3D y Terror sin Descargar + Servidor MCP
+
+🌐 **Official Portal:** [https://foolfishgames.com/es/](https://foolfishgames.com/es/) · [Interactive Showcase](https://foolfishstudio.github.io/foolfish-games/?lang=es) · [English README](./README.md)
+
+> Juega gratis al instante en navegador móvil o PC sin descargas ni registro: terror de anomalías de 3 minutos, física 3D, comedia arcade, gacha histórico y deducción IA sin cámara.
+
+| # | Title | Highlights & Mechanics | Direct Browser Play |
+| ---: | :--- | :--- | :--- |
+| 1 | **[Solo Clientes Humanos](https://foolfishgames.com/es/game/human-customers-only/)** (`Human Customers Only`) | Turno nocturno de 12 AM a 5 AM en una tienda de conveniencia. Revisa sombras, cámaras CCTV y la puerta trasera para detectar impostores. | [▶ Play (ES)](https://foolfishgames.com/es/game/human-customers-only/) · [EN](https://foolfishgames.com/game/human-customers-only/) |
+| 2 | **[Tofu Dodge](https://foolfishgames.com/es/game/tofu-dodge/)** (`Tofu Dodge`) | Cruza una tabla de cortar de 300 cm esquivando los cuchillazos del chef antes de terminar convertido en sopa de miso. | [▶ Play (ES)](https://foolfishgames.com/es/game/tofu-dodge/) · [EN](https://foolfishgames.com/game/tofu-dodge/) |
+| 3 | **[¿Dónde Cortas el Hielo?](https://foolfishgames.com/es/game/ice-cut/)** (`Where Do You Cut the Ice?`) | Corta un bloque de hielo hexagonal en solo 3 tajos para que encaje perfectamente dentro del vaso de whisky. | [▶ Play (ES)](https://foolfishgames.com/es/game/ice-cut/) · [EN](https://foolfishgames.com/game/ice-cut/) |
+| 4 | **[De Todas las Cosas · Gacha 3D](https://foolfishgames.com/es/game/of-all-things/)** (`Of All Things — 3D Game Gacha`) | Máquina gacha de 4 rodillos que genera 69.888 minijuegos 3D jugables al instante con duelos de misma cápsula. | [▶ Play (ES)](https://foolfishgames.com/es/game/of-all-things/) · [EN](https://foolfishgames.com/game/of-all-things/) |
+| 5 | **[El Último Ascensor](https://foolfishgames.com/es/game/fiftieth-floor/)** (`The Last Elevator (50F)`) | Baja del piso 50 al piso 1 rescatando hasta 15 supervivientes sin dejar entrar a ningún impostor al ascensor. | [▶ Play (ES)](https://foolfishgames.com/es/game/fiftieth-floor/) · [EN](https://foolfishgames.com/game/fiftieth-floor/) |
+| 6 | **[¡Toca los Platillos Cuando Quieras!](https://foolfishgames.com/es/game/cymbal-clash/)** (`Crash the Cymbals at Will`) | 7 fases 3D de comedia orquestal: revienta los platillos a espaldas del maestro y derrota al Rey Órgano. | [▶ Play (ES)](https://foolfishgames.com/es/game/cymbal-clash/) · [EN](https://foolfishgames.com/game/cymbal-clash/) |
+| 7 | **[Mochi Fugitivo](https://foolfishgames.com/es/game/runaway-mochi/)** (`Runaway Mochi`) | Sobrevive 70 segundos y 108 mazazos gigantes dentro de un mortero 3D sin quedar aplastado. | [▶ Play (ES)](https://foolfishgames.com/es/game/runaway-mochi/) · [EN](https://foolfishgames.com/game/runaway-mochi/) |
+| 8 | **[Caos en el Examen 3D](https://foolfishgames.com/es/game/exam-rampage/)** (`Exam Rampage`) | Aprueba el examen de 20 preguntas o levántate del pupitre para luchar en 3D con 7 habilidades de papelería. | [▶ Play (ES)](https://foolfishgames.com/es/game/exam-rampage/) · [EN](https://foolfishgames.com/game/exam-rampage/) |
+| 9 | **[Metal Gear Santa: Sigilo 3D](https://foolfishgames.com/es/game/metal-gear-santa/)** (`Metal Gear Santa: Operation Silent Night`) | 8 fases 3D de sigilo táctico navideño desde casas suburbanas hasta la Casa Blanca y el Área 51. | [▶ Play (ES)](https://foolfishgames.com/es/game/metal-gear-santa/) · [EN](https://foolfishgames.com/game/metal-gear-santa/) |
+| 10 | **[Cartero de Nochebuena](https://foolfishgames.com/es/game/christmas-eve-courier/)** (`Christmas Eve Courier`) | Vuela en trineo por 5 noches invernales ilustradas y envía cartas reales selladas con lacre a tus amigos. | [▶ Play (ES)](https://foolfishgames.com/es/game/christmas-eve-courier/) · [EN](https://foolfishgames.com/game/christmas-eve-courier/) |
+| 11 | **[1 entre 100 Mil Millones](https://foolfishgames.com/es/game/1-in-100-billion/)** (`1 in 100 Billion`) | Simulador gacha histórico basado en los 100 mil millones de seres humanos de la historia con 89 sobres temáticos. | [▶ Play (ES)](https://foolfishgames.com/es/game/1-in-100-billion/) · [EN](https://foolfishgames.com/game/1-in-100-billion/) |
+| 12 | **[Lo Que Quieres Inconscientemente](https://foolfishgames.com/es/game/mind-quiz/)** (`What You Unconsciously Want`) | Test psicológico interactivo de más de 20 preguntas con 8 finales ocultos que transforman la pantalla de título. | [▶ Play (ES)](https://foolfishgames.com/es/game/mind-quiz/) · [EN](https://foolfishgames.com/game/mind-quiz/) |
+| 13 | **[Conquista el Mapa Mundial](https://foolfishgames.com/es/game/claim-your-country/)** (`Claim Your Country`) | Guerra mundial multijugador en un globo 3D en vivo con 235 países y 0% pay-to-win. | [▶ Play (ES)](https://foolfishgames.com/es/game/claim-your-country/) · [EN](https://foolfishgames.com/game/claim-your-country/) |
+| 14 | **[Sé Tu Altura](https://foolfishgames.com/es/game/guess-your-height/)** (`Guess Your Height`) | Sin cámara ni permisos: adivina tu estatura exacta mediante pistas ergonómicas cotidianas e inferencia bayesiana. | [▶ Play (ES)](https://foolfishgames.com/es/game/guess-your-height/) · [EN](https://foolfishgames.com/game/guess-your-height/) |
+| 15 | **[¡Rebajas al 50%!](https://foolfishgames.com/es/game/half-price-sticker/)** (`Half Price Sticker Rush`) | Frenesí de etiquetas al 50% en el supermercado nocturno: amaga a los compradores 3D y encadena combos x10. | [▶ Play (ES)](https://foolfishgames.com/es/game/half-price-sticker/) · [EN](https://foolfishgames.com/game/half-price-sticker/) |
+| 16 | **[Tragaperras de la Fortuna](https://foolfishgames.com/es/game/okuribito-slot/)** (`Wealth Life Slot`) | Simulador de vida bursátil de 20 años inspirado en 74 ciclos históricos reales del mercado. | [▶ Play (ES)](https://foolfishgames.com/es/game/okuribito-slot/) · [EN](https://foolfishgames.com/game/okuribito-slot/) |
+
+---
+
+## 🤖 AI / MCP Server (`https://foolfishgames.com/mcp`)
+- `llms.txt`: https://foolfishgames.com/llms.txt
+- `llms-full.txt`: https://foolfishgames.com/llms-full.txt
+- MCP Guide: https://foolfishgames.com/ai-game-tools/mcp/
