@@ -247,16 +247,16 @@
         const article = document.createElement("article");
         article.className = "card";
         article.innerHTML = `
-          <a class="card-media" href="${playUrl}" target="_blank" rel="noopener">
+          <a class="card-media" href="${playUrl}" data-ff-game="${g.slug}" data-ff-target="card_cover" target="_blank" rel="noopener">
             <img src="${imgUrl}" alt="${title}" loading="lazy" width="1200" height="630" />
           </a>
           <div class="card-body">
             <div class="kicker">${g.badge}</div>
-            <h2><a href="${playUrl}" target="_blank" rel="noopener">${title}</a></h2>
+            <h2><a href="${playUrl}" data-ff-game="${g.slug}" data-ff-target="card_title" target="_blank" rel="noopener">${title}</a></h2>
             <p>${desc}</p>
             <div class="card-actions">
-              <a class="play-pill" href="${playUrl}" target="_blank" rel="noopener">${copy.play}</a>
-              <a class="guide-link" href="${g.guideUrl}" target="_blank" rel="noopener">${copy.guide}</a>
+              <a class="play-pill" href="${playUrl}" data-ff-game="${g.slug}" data-ff-target="play_button" target="_blank" rel="noopener">${copy.play}</a>
+              <a class="guide-link" href="${g.guideUrl}" data-ff-game="${g.slug}" data-ff-target="guide_link" target="_blank" rel="noopener">${copy.guide}</a>
             </div>
           </div>
         `;
@@ -264,19 +264,69 @@
       }
     }
 
+    const BEACON_URL = "https://foolfishgames.com/og/card/_beacon.gif";
+    const UPSTREAM_REF = (() => {
+      try { return document.referrer ? (new URL(document.referrer).hostname || "") : ""; }
+      catch { return ""; }
+    })();
+
+    function trackShowcase(ev, extra = {}) {
+      try {
+        const q = new URLSearchParams({
+          src: "gh_pages",
+          ev,
+          lang: curLang,
+          r: UPSTREAM_REF,
+          t: Date.now().toString(36),
+          ...extra,
+        });
+        const img = new Image(1, 1);
+        img.referrerPolicy = "origin";
+        img.src = `${BEACON_URL}?${q.toString()}`;
+      } catch {}
+    }
+
+    function attachOutboundAttribution(e) {
+      if (e.type === "auxclick" && e.button !== 1) return;
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a) return;
+      const rawHref = a.getAttribute("href") || "";
+      if (!rawHref.startsWith("https://foolfishgames.com/")) return;
+      const game = a.dataset.ffGame || (a.id === "heroCta" || a.id === "portalHomeLink" ? "portal_home" : "portal_link");
+      const targetKind = a.dataset.ffTarget || a.id || "outbound_link";
+      trackShowcase("click", { game, d: targetKind });
+      try {
+        const u = new URL(rawHref);
+        if (!u.searchParams.has("ref")) {
+          u.searchParams.set("ref", "gh_pages");
+          u.searchParams.set("utm_source", "github_pages");
+          u.searchParams.set("utm_medium", "showcase");
+          u.searchParams.set("utm_campaign", "foolfish_studio");
+          a.setAttribute("href", u.toString());
+          setTimeout(() => a.setAttribute("href", rawHref), 150);
+        }
+      } catch {}
+    }
+
+    document.addEventListener("click", attachOutboundAttribution, { capture: true });
+    document.addEventListener("auxclick", attachOutboundAttribution, { capture: true });
+
     document.getElementById("langBar").addEventListener("click", e => {
       const btn = e.target.closest(".lang-btn");
-      if (!btn) return;
+      if (!btn || btn.dataset.lang === curLang) return;
       curLang = btn.dataset.lang;
       render();
+      trackShowcase("lang", { d: curLang });
     });
     document.getElementById("filterBar").addEventListener("click", e => {
       const btn = e.target.closest(".filter-chip");
-      if (!btn) return;
+      if (!btn || btn.dataset.cat === curCat) return;
       curCat = btn.dataset.cat;
       render();
+      trackShowcase("filter", { d: curCat });
     });
     render();
+    trackShowcase("view", { d: curCat });
   </script>
 </body>
 </html>
