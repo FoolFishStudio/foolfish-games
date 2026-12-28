@@ -1,6 +1,7 @@
 # 🐟 FoolFish Games 官方免下載網頁遊戲目錄與 AI MCP 探索伺服器
 
-🌐 **Official Portal:** [https://foolfishgames.com/zh-hant/](https://foolfishgames.com/zh-hant/) · [Interactive Showcase](https://foolfishstudio.github.io/foolfish-games/?lang=zh-hant) · [English README](./README.md)
+🌐 **Official Portal:** [https://foolfishgames.com/zh-hant/](https://foolfishgames.com/zh-hant/) · [Interactive Showcase](https://foolfishstudio.github.io/?lang=zh-hant) · [English README](./README.md)
+📱 **Google Play 官方 Android App 正式上架（免費）:** **[FoolFish Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — 支援直式下滑刷遊、20+ 款觸控特調專版、跨端雲端存檔與每日新遊雲端熱更！
 
 > 免下載、免登入、手機與電腦瀏覽器即開即玩！收錄 3 分鐘偽人異常恐怖、3D 物理惡搞街機、人生拉霸模擬、千億歷史抽卡與零鏡頭貝葉斯推理遊戲。
 

@@ -1,12 +1,21 @@
-# 🐟 FoolFish Games — Official Global Browser Game Catalog, Showcase & MCP Server
+# 🐟 FoolFish Games — Official Global Browser Game Catalog, Google Play Android App & MCP Server
 
 [![Play on FoolFishGames.com](https://img.shields.io/badge/Play_Instantly-FoolFishGames.com-f59e0b?style=for-the-badge)](https://foolfishgames.com/)
-[![Interactive Showcase](https://img.shields.io/badge/Interactive_Gallery-GitHub_Pages-10b981?style=for-the-badge)](https://foolfishstudio.github.io/foolfish-games/)
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-FoolFish_Games_(Android)-34a853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=app.foolfish.games)
+[![Official Showcase](https://img.shields.io/badge/Official_Showcase-foolfishstudio.github.io-10b981?style=for-the-badge)](https://foolfishstudio.github.io/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable_HTTP_Live-38bdf8?style=for-the-badge)](https://foolfishgames.com/ai-game-tools/mcp/)
 
 **Languages:** **English** · [日本語 (`README.ja.md`)](./README.ja.md) · [繁體中文 (`README.zh-TW.md`)](./README.zh-TW.md) · [한국어 (`README.ko.md`)](./README.ko.md) · [Español (`README.es.md`)](./README.es.md)
 
-> **FoolFish Games** ([foolfishgames.com](https://foolfishgames.com/)) is an independent studio portal publishing **46+ instant-play 3D physics, 3-minute anomaly horror, life-slot simulation, historical probability gacha, and zero-camera Bayesian deduction browser games** — playable immediately on desktop & mobile browsers with **zero downloads, zero login wall, and 0% pay-to-win**.
+> **FoolFish Games** ([foolfishgames.com](https://foolfishgames.com/)) is an independent game studio publishing **46+ instant-play 3D physics, 3-minute anomaly horror, life-slot simulation, historical probability gacha, and zero-camera Bayesian deduction games** — playable immediately in desktop & mobile browsers (**0% pay-to-win, zero login wall**) OR natively inside our **official Android app on Google Play ([`app.foolfish.games`](https://play.google.com/store/apps/details?id=app.foolfish.games))**.
+
+---
+
+## 📱 Official Android App on Google Play (`app.foolfish.games`)
+
+- **Google Play Store (Live Worldwide, Free):** **[FoolFish: Instant Mini Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)**
+- **Swipe-to-Play Discovery Feed:** Vertical swipe discovery feed + searchable library & walkthrough guides across **20+ touch-optimized originals** (*Human Customers Only*, *Tofu Dodge*, *The Last Elevator 50F*, *Crash the Cymbals at Will*, *Exam Rampage*, *1 in 100 Billion*, *Claim Your Country*, *Guess Your Height*, *Half Price Sticker Rush*, *Wealth Life Slot*, *Stall Tactics*, and more).
+- **Cloud Hot-Updated Daily Drops:** New games published on `foolfishgames.com` sync straight to the Android app feed without requiring an APK update, paired with cross-platform cloud saves, 7 UI languages, and 1v1 `?rc=` friend duel links.
 
 ---
 
@@ -87,6 +96,8 @@ FoolFish Games provides a **free, public, stateless, read-only MCP server** (`PO
 - Concise LLM Index: [`https://foolfishgames.com/llms.txt`](https://foolfishgames.com/llms.txt)
 - Full Catalog & Mechanics Reference: [`https://foolfishgames.com/llms-full.txt`](https://foolfishgames.com/llms-full.txt)
 - Structured Overseas Flagships JSON: [`./catalog/overseas-flagships.json`](./catalog/overseas-flagships.json)
+- Root Showcase & Sitemap: [`https://foolfishstudio.github.io/`](https://foolfishstudio.github.io/) · [`sitemap.xml`](https://foolfishstudio.github.io/sitemap.xml) · [`llms.txt`](https://foolfishstudio.github.io/llms.txt)
+- Official Google Play Android App: [`https://play.google.com/store/apps/details?id=app.foolfish.games`](https://play.google.com/store/apps/details?id=app.foolfish.games)
 - MCP Health Check: [`https://foolfishgames.com/mcp/health`](https://foolfishgames.com/mcp/health)
 
 ---

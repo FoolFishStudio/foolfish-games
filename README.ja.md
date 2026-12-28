@@ -1,6 +1,7 @@
 # 🐟 FoolFish Games（フールフィッシュ・ゲームズ）公式ブラウザゲームカタログ＆MCPサーバー
 
-🌐 **Official Portal:** [https://foolfishgames.com/ja/](https://foolfishgames.com/ja/) · [Interactive Showcase](https://foolfishstudio.github.io/foolfish-games/?lang=ja) · [English README](./README.md)
+🌐 **Official Portal:** [https://foolfishgames.com/ja/](https://foolfishgames.com/ja/) · [Interactive Showcase](https://foolfishstudio.github.io/?lang=ja) · [English README](./README.md)
+📱 **Google Play 公式 Android アプリ配信中（無料）:** **[FoolFish Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — 縦スワイプで20作以上のタッチ最適化ミニゲーム＆アプリ更新不要のクラウド新作配信に対応！
 
 > ダウンロード不要・登録不要でPC／スマホのブラウザから即遊べる3分間異変ホラー、3D物理バカゲー、人生スロット、歴史確率ガチャ、カメラ不要AI診断ゲームの公式インデックスです。
 

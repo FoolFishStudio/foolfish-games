@@ -1,6 +1,7 @@
 # 🐟 FoolFish Games — Catálogo Oficial de Juegos de Navegador 3D y Terror sin Descargar + Servidor MCP
 
-🌐 **Official Portal:** [https://foolfishgames.com/es/](https://foolfishgames.com/es/) · [Interactive Showcase](https://foolfishstudio.github.io/foolfish-games/?lang=es) · [English README](./README.md)
+🌐 **Official Portal:** [https://foolfishgames.com/es/](https://foolfishgames.com/es/) · [Interactive Showcase](https://foolfishstudio.github.io/?lang=es) · [English README](./README.md)
+📱 **App Oficial para Android en Google Play (Gratis):** **[FoolFish Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — Feed deslizable con más de 20 minijuegos táctiles, estrenos diarios en la nube y progreso sincronizado.
 
 > Juega gratis al instante en navegador móvil o PC sin descargas ni registro: terror de anomalías de 3 minutos, física 3D, comedia arcade, gacha histórico y deducción IA sin cámara.
 

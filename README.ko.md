@@ -1,6 +1,7 @@
 # 🐟 FoolFish Games 공식 무설치 웹게임 카탈로그 & AI MCP 서버
 
-🌐 **Official Portal:** [https://foolfishgames.com/ko/](https://foolfishgames.com/ko/) · [Interactive Showcase](https://foolfishstudio.github.io/foolfish-games/?lang=ko) · [English README](./README.md)
+🌐 **Official Portal:** [https://foolfishgames.com/ko/](https://foolfishgames.com/ko/) · [Interactive Showcase](https://foolfishstudio.github.io/?lang=ko) · [English README](./README.md)
+📱 **Google Play 공식 Android 앱 정식 출시 (무료):** **[FoolFish Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — 스와이프 미니게임 피드, 20종 이상의 터치 최적화 오리지널 게임 및 클라우드 실시간 신작 업데이트 지원!
 
 > 설치 없이, 로그인 없이 PC와 모바일 브라우저에서 즉시 플레이 가능한 3분 이상현상 공포, 3D 물리 병맛 액션, 인생 슬롯, 역사 가챠 웹게임 공식 디렉터리입니다.
 

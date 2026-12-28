@@ -1,7 +1,7 @@
 {
   "name": "foolfish-games-mcp",
-  "version": "1.0.0",
-  "description": "Official FoolFish Games Global Catalog & Zero-Dependency Read-Only Model Context Protocol (MCP) Discovery Bridge",
+  "version": "1.1.0",
+  "description": "Official FoolFish Games Global Web & Google Play Android App Catalog + Zero-Dependency Read-Only Model Context Protocol (MCP) Discovery Bridge",
   "type": "module",
   "bin": {
     "foolfish-games-mcp": "./mcp/stdio-bridge.mjs"
@@ -23,7 +23,10 @@
     "anomaly-horror",
     "indie-games",
     "html5-games",
-    "foolfish-games"
+    "foolfish-games",
+    "google-play",
+    "android-games",
+    "mobile-games"
   ],
   "license": "MIT"
 }
