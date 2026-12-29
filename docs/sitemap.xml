@@ -25,6 +25,27 @@
     <loc>https://foolfishstudio.github.io/foolfish-games/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foolfishstudio.github.io/foolfish-games/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foolfishstudio.github.io/foolfish-games/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://foolfishstudio.github.io/foolfish-games/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://foolfishstudio.github.io/foolfish-games/?lang=zh-hant" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://foolfishstudio.github.io/foolfish-games/?lang=zh-hans" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://foolfishstudio.github.io/foolfish-games/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://foolfishstudio.github.io/foolfish-games/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://foolfishstudio.github.io/foolfish-games/?lang=pt" />
+  </url>
+  <url>
+    <loc>https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/?lang=zh-hant" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/?lang=pt" />
   </url>
 </urlset>

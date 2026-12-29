@@ -723,36 +723,46 @@
     {
       "slug": "claim-your-country",
       "category": "deduction",
-      "badge": "235-Country Live 3D Globe War",
-      "shortPath": "/country",
+      "tags": [
+        "multiplayer",
+        "3d-globe",
+        "season-2"
+      ],
+      "season": "S2: 2027 Global Flag Cup",
+      "starterGiftCode": "S2PARACHUTE",
+      "badge": "🔴 S2 LIVE · 235-Flag 3D Globe Battle",
+      "shortPath": "/claim",
       "titles": {
-        "en": "Claim Your Country",
-        "ja": "世界地図・国盗り合戦",
-        "zh-hant": "世界地圖領土爭奪戰",
-        "ko": "세계지도 영토 전쟁",
-        "es": "Conquista el Mapa Mundial",
-        "pt": "Conquiste o Mapa Mundial",
-        "zh-hans": "世界地图领土争夺战"
+        "en": "Claim Your Country S2 — Global Flag Cup",
+        "ja": "世界地図・国盗り合戦 S2（世界国旗杯）",
+        "zh-hant": "世界地圖領土爭奪戰 S2（全球國旗盃）",
+        "ko": "세계지도 영토 전쟁 S2 (글로벌 국기컵)",
+        "es": "Conquista el Mapa Mundial S2",
+        "pt": "Conquiste o Mapa Mundial S2",
+        "zh-hans": "世界地图领土争夺战 S2（全球国旗杯）"
       },
       "descriptions": {
-        "en": "100% No-Pay-to-Win live 3D globe territory war across 235 countries with strict 8-CPS fair-play cap, 1.25x homeland reclaim bonus, and 6-hour Alien Boss invasions.",
-        "ja": "世界235カ国がリアルタイムで塗り替わる完全課金要素ゼロの3D地球儀・国盗り合戦！秒間8連打上限＆故郷奪還1.25倍ボーナス搭載。",
-        "zh-hant": "全球 235 國即時同步的零課金 3D 地球儀領土大戰！嚴格 8 CPS 公平手速上限、故鄉奪回 1.25 倍加成與外星魔王入侵。",
-        "ko": "전 세계 235개국이 실시간으로 격돌하는 100% 무과금 3D 지구본 영토 전쟁!",
-        "es": "Guerra mundial multijugador en un globo 3D en vivo con 235 países y 0% pay-to-win.",
-        "pt": "Guerra territorial global ao vivo em globo 3D com 235 países e 100% fair-play sem pay-to-win.",
-        "zh-hans": "全球 235 国实时同步的零氪金 3D 地球仪领土大战！严格 8 CPS 公平手速上限、故乡夺回 1.25 倍加成与外星魔王入侵。"
+        "en": "Season 2 (2027 Global Flag Cup): 100% No-Pay-to-Win live 3D globe territory war across 235 flags with +800 Starter Charges (S2PARACHUTE), strict 8-CPS fair-play cap, 1.25x homeland reclaim bonus, and 6-hour Alien Boss invasions.",
+        "ja": "S2「2027世界国旗杯」開幕！世界235カ国がリアルタイムで塗り替わる完全課金要素ゼロの3D地球儀・国盗り合戦。+800初期チャージ（S2PARACHUTE）、秒間8連打上限＆故郷奪還1.25倍ボーナス搭載。",
+        "zh-hant": "S2「2027 全球國旗盃」開打！全球 235 旗即時同步的零課金 3D 地球儀領土大戰，空投即領 +800 初始能量（S2PARACHUTE）、嚴格 8 CPS 公平上限、故鄉奪回 1.25 倍加成與外星魔王入侵。",
+        "ko": "S2 '2027 글로벌 국기컵' 개막! 전 세계 235개국이 실시간으로 격돌하는 100% 무과금 3D 지구본 영토 전쟁 (+800 스타터 차지 S2PARACHUTE · 8 CPS 공정 상한 · 본토 수복 1.25배).",
+        "es": "Temporada 2 (2027 Global Flag Cup): guerra mundial multijugador en un globo 3D en vivo con 235 banderas, +800 cargas iniciales (S2PARACHUTE) y 0% pay-to-win.",
+        "pt": "Temporada 2 (2027 Global Flag Cup): guerra territorial global ao vivo em globo 3D com 235 bandeiras, +800 cargas iniciais (S2PARACHUTE) e 100% fair-play sem pay-to-win.",
+        "zh-hans": "S2“2027 全球国旗杯”开打！全球 235 旗实时同步的零氪金 3D 地球仪领土大战，空投即领 +800 初始能量（S2PARACHUTE）、严格 8 CPS 公平手速上限、故乡夺回 1.25 倍加成与外星魔王入侵。"
       },
       "urls": {
-        "en": "https://foolfishgames.com/game/claim-your-country/",
-        "ja": "https://foolfishgames.com/ja/game/claim-your-country/",
-        "zh-hant": "https://foolfishgames.com/zh-hant/game/claim-your-country/",
-        "ko": "https://foolfishgames.com/ko/game/claim-your-country/",
-        "es": "https://foolfishgames.com/es/game/claim-your-country/",
-        "pt": "https://foolfishgames.com/pt/game/claim-your-country/",
-        "zh-hans": "https://foolfishgames.com/zh-hans/game/claim-your-country/"
+        "en": "https://foolfishgames.com/game/claim-your-country/?gift=S2PARACHUTE",
+        "ja": "https://foolfishgames.com/ja/game/claim-your-country/?gift=S2PARACHUTE",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/claim-your-country/?gift=S2PARACHUTE",
+        "ko": "https://foolfishgames.com/ko/game/claim-your-country/?gift=S2PARACHUTE",
+        "es": "https://foolfishgames.com/es/game/claim-your-country/?gift=S2PARACHUTE",
+        "pt": "https://foolfishgames.com/pt/game/claim-your-country/?gift=S2PARACHUTE",
+        "zh-hans": "https://foolfishgames.com/zh-hans/game/claim-your-country/?gift=S2PARACHUTE"
       },
       "guideUrl": "https://foolfishgames.com/blog/claim-your-country-guide/",
+      "s2GuideUrl": "https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/",
+      "s2BlogUrl": "https://foolfishgames.com/blog/claim-your-country-s2-global-flag-cup/",
+      "androidAppUrl": "https://foolfishgames.com/app/claim-your-country/",
       "ogCards": {
         "en": "https://foolfishgames.com/og/card/en/claim-your-country.jpg",
         "ja": "https://foolfishgames.com/og/card/ja/claim-your-country.jpg",
