@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.1.0",
-  "updatedAt": "2026-12-29",
+  "schemaVersion": "1.2.0",
+  "updatedAt": "2026-12-30",
   "publisher": {
     "name": "FoolFish Studio",
     "url": "https://foolfishgames.com/",
@@ -13,7 +13,9 @@
     "llmsFullTxt": "https://foolfishgames.com/llms-full.txt",
     "githubPagesLlmsTxt": "https://foolfishstudio.github.io/llms.txt",
     "mcpEndpoint": "https://foolfishgames.com/mcp",
-    "mcpHealth": "https://foolfishgames.com/mcp/health"
+    "mcpHealth": "https://foolfishgames.com/mcp/health",
+    "showcaseLlmsTxt": "https://foolfishstudio.github.io/foolfish-games/llms.txt",
+    "showcaseSitemap": "https://foolfishstudio.github.io/foolfish-games/sitemap.xml"
   },
   "mobileApps": {
     "android": {
@@ -25,7 +27,7 @@
       "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games",
       "price": "0",
       "priceCurrency": "USD",
-      "liveGamesCount": 20,
+      "liveGamesCount": 23,
       "languages": [
         "en",
         "ja",
@@ -132,6 +134,207 @@
     }
   ],
   "flagshipGames": [
+    {
+      "slug": "rain-or-shine",
+      "category": "physics",
+      "tags": [
+        "action",
+        "new-2027"
+      ],
+      "badge": "☔ 2027 NEW · 3D Umbrella Katana Parry",
+      "shortPath": "/umbrella",
+      "showcasePath": "./rain-or-shine/",
+      "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/rain-or-shine/",
+      "titles": {
+        "en": "Rain or Shine · 雨天決行",
+        "ja": "雨天決行 · Rain or Shine",
+        "zh-hant": "雨天決行 · Rain or Shine",
+        "ko": "우천결행 · Rain or Shine",
+        "es": "Rain or Shine · Paraguas Katana 3D",
+        "pt": "Rain or Shine · Guarda-Chuva Katana 3D",
+        "zh-hans": "雨天决行 · Rain or Shine"
+      },
+      "descriptions": {
+        "en": "Turn a rainy walk home into a 3-boss umbrella katana duel: snap shut for iaido slashes, open on the impact frame for posture-breaking parries, unleash rainwater spin counters & climb millisecond leaderboards.",
+        "ja": "雨の放課後の帰り道、傘を閉じて居合斬り、敵の刃が届く瞬間に傘を開いて体幹を崩すジャスト弾き（パリィ）、雨水チャージで大傘回転反撃！全3連戦ミリ秒ランキング対応。",
+        "zh-hant": "放學雨中把雨傘當武士刀的 3D 劍戟三連戰！合傘居合疾斬、命中最後一幀撐傘彈反震碎架勢、傘面蓄雨水施放大傘迴旋反擊，支援毫秒級全球競速榜。",
+        "ko": "비 오는 하굣길 우산을 일본도처럼 휘두르는 3연속 보스 패링 대결! 우산을 접어 고속 베기, 타격 직전 펼쳐서 체간을 부수는 저스트 패링, 빗물 충전 회전 반격 & 밀리초 글로벌 랭킹.",
+        "es": "Duelo 3D de paraguas-katana bajo la lluvia en 3 jefes: cierra el paraguas para tajos iaido, ábrelo en el último fotograma para hacer parry, carga agua de lluvia y compite al milisegundo.",
+        "pt": "Duelo 3D de guarda-chuva katana na chuva contra 3 chefes: feche para cortes iaido, abra no frame exato para quebrar a postura com parry, acumule chuva e dispute o ranking em milissegundos.",
+        "zh-hans": "放学雨中把雨伞当武士刀的 3D 剑戟三连战！合伞居合挥斩、命中最后一帧撑伞弹反击溃架势、伞面蓄雨水施放大伞回旋反击，支持毫秒级全球竞速榜。"
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/rain-or-shine/",
+        "ja": "https://foolfishgames.com/ja/game/rain-or-shine/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/rain-or-shine/",
+        "ko": "https://foolfishgames.com/ko/game/rain-or-shine/",
+        "es": "https://foolfishgames.com/es/game/rain-or-shine/",
+        "pt": "https://foolfishgames.com/pt/game/rain-or-shine/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/game/rain-or-shine/"
+      },
+      "appUrls": {
+        "en": "https://foolfishgames.com/app/rain-or-shine/",
+        "ja": "https://foolfishgames.com/ja/app/rain-or-shine/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/app/rain-or-shine/",
+        "ko": "https://foolfishgames.com/ko/app/rain-or-shine/",
+        "es": "https://foolfishgames.com/es/app/rain-or-shine/",
+        "pt": "https://foolfishgames.com/pt/app/rain-or-shine/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/app/rain-or-shine/"
+      },
+      "androidAppUrl": "https://foolfishgames.com/app/rain-or-shine/",
+      "newsUrl": "https://foolfishgames.com/blog/rain-or-shine-news/",
+      "guideUrl": "https://foolfishgames.com/blog/rain-or-shine-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/rain-or-shine.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/rain-or-shine.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/rain-or-shine.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/rain-or-shine.jpg",
+        "es": "https://foolfishgames.com/og/card/es/rain-or-shine.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/rain-or-shine.jpg",
+        "zh-hans": "https://foolfishgames.com/og/card/zh-hant/rain-or-shine.jpg"
+      },
+      "androidLive": true,
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games&referrer=utm_source%3Dgithub_io%26utm_medium%3Dshowcase%26utm_campaign%3Dny2027_rain-or-shine"
+    },
+    {
+      "slug": "kanaderu",
+      "category": "physics",
+      "tags": [
+        "action",
+        "rhythm",
+        "new-2027"
+      ],
+      "badge": "🔨 2027 NEW · 3D Carpentry ASMR Rhythm",
+      "shortPath": "/nail",
+      "showcasePath": "./kanaderu/",
+      "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/kanaderu/",
+      "titles": {
+        "en": "Kanaderu · かなでる",
+        "ja": "かなでる · Kanaderu",
+        "zh-hant": "かなでる · Kanaderu（敲釘子音遊）",
+        "ko": "카나데루 · かなでる",
+        "es": "Kanaderu · Ritmo Carpintería ASMR 3D",
+        "pt": "Kanaderu · Ritmo Marcenaria ASMR 3D",
+        "zh-hans": "かなでる · Kanaderu（敲钉子音游）"
+      },
+      "descriptions": {
+        "en": "3.5 MB portrait & landscape 3D carpentry ASMR rhythm game: tap straight nails to synthesize melodies, hold bent nails to pull them out, craft from doghouses to Earth & a Black Hole, and top live JST daily boards.",
+        "ja": "超軽量3.5MB・縦横両対応の3D釘打ち木工ASMR音ゲー！直釘タップでメロディを奏で、曲がり釘は長押しで引き抜き、犬小屋から地球・ブラックホールまで建造。日別＆楽曲ランキング搭載。",
+        "zh-hant": "3.5 MB 直式單手與橫式通吃的 3D 敲釘子木工 ASMR 音遊！點按敲直釘即時合成旋律、長按拔彎釘飛木屑，作品從狗窩一路升級至地球與黑洞，內建即時日榜與單曲榜。",
+        "ko": "3.5MB 초경량 세로·가로 한손 3D 못 박기 목공 ASMR 리듬게임! 곧은 못은 탭해 멜로디를 연주하고 휜 못은 길게 눌러 뽑아내며 개집부터 지구와 블랙홀까지 제작하세요.",
+        "es": "Juego 3D de ritmo y carpintería ASMR (3.5 MB, vertical y horizontal): toca clavos rectos para crear melodías, mantén clavos doblados para sacarlos y construye hasta un Agujero Negro.",
+        "pt": "Jogo 3D de ritmo e marcenaria ASMR (3.5 MB, vertical e horizontal): toque pregos retos na batida, segure pregos tortos para arrancá-los e construa até a Terra e um Buraco Negro.",
+        "zh-hans": "3.5 MB 竖屏单手与横屏通吃的 3D 敲钉子木工 ASMR 音游！点按敲直钉即时合成旋律、长按拔弯钉飞木屑，作品从狗窝一路升级至地球与黑洞，内置实时日榜与单曲榜。"
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/kanaderu/",
+        "ja": "https://foolfishgames.com/ja/game/kanaderu/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/kanaderu/",
+        "ko": "https://foolfishgames.com/ko/game/kanaderu/",
+        "es": "https://foolfishgames.com/es/game/kanaderu/",
+        "pt": "https://foolfishgames.com/pt/game/kanaderu/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/game/kanaderu/"
+      },
+      "appUrls": {
+        "en": "https://foolfishgames.com/app/kanaderu/",
+        "ja": "https://foolfishgames.com/ja/app/kanaderu/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/app/kanaderu/",
+        "ko": "https://foolfishgames.com/ko/app/kanaderu/",
+        "es": "https://foolfishgames.com/es/app/kanaderu/",
+        "pt": "https://foolfishgames.com/pt/app/kanaderu/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/app/kanaderu/"
+      },
+      "androidAppUrl": "https://foolfishgames.com/app/kanaderu/",
+      "newsUrl": "https://foolfishgames.com/blog/kanaderu-news/",
+      "guideUrl": "https://foolfishgames.com/blog/kanaderu-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/kanaderu.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/kanaderu.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/kanaderu.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/kanaderu.jpg",
+        "es": "https://foolfishgames.com/og/card/es/kanaderu.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/kanaderu.jpg",
+        "zh-hans": "https://foolfishgames.com/og/card/zh-hant/kanaderu.jpg"
+      },
+      "androidLive": true,
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games&referrer=utm_source%3Dgithub_io%26utm_medium%3Dshowcase%26utm_campaign%3Dny2027_kanaderu"
+    },
+    {
+      "slug": "cold-bore",
+      "category": "physics",
+      "tags": [
+        "action",
+        "multiplayer",
+        "coop",
+        "new-2027"
+      ],
+      "badge": "🚁 2027 NEW · AC-130 Thermal & Live 2P Co-op",
+      "shortPath": "/ac130",
+      "showcasePath": "./cold-bore/",
+      "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/cold-bore/",
+      "titles": {
+        "en": "Cold Bore — AC-130, Sub, Sniper & 2P Co-op",
+        "ja": "Cold Bore（AC-130熱映像・潜水艦・狙撃＆2人協力）",
+        "zh-hant": "Cold Bore（AC-130 熱成像砲艇與雙人連線）",
+        "ko": "Cold Bore (AC-130 열화상 건쉽 & 2인 협동)",
+        "es": "Cold Bore — AC-130 Térmico, Sniper y Co-op 2J",
+        "pt": "Cold Bore — AC-130 Térmico, Sniper e Co-op 2J",
+        "zh-hans": "Cold Bore（AC-130 热成像炮艇与双人联机）"
+      },
+      "descriptions": {
+        "en": "Zero-install 3D military campaign + 1-link live 2-player WebSocket co-op: fire 25mm/40mm/105mm white-hot AC-130 thermal optics, steer wire-guided submarine torpedoes, and land snowy ridge windage sniper shots.",
+        "ja": "0GB即遊の陸海空3D軍事キャンペーン＋URL招待1秒合流のリアルタイム2人協力Co-op！AC-130白熱サーマル砲撃（25/40/105mm）、潜水艦有線魚雷、雪嶺風読みスナイパーをフルボイス収録。",
+        "zh-hant": "0 GB 免安裝海陸空三棲 3D 軍事戰役＋1 秒短鏈即時雙人連線合作！操控 25/40/105mm 白熱化 AC-130 熱成像砲艇、潛艇潛望鏡線導魚雷與雪嶺風偏屏息狙擊。",
+        "ko": "0GB 무설치 육해공 3D 전술 캠페인 + 링크 1초 합류 실시간 2인 온라인 협동! 25/40/105mm AC-130 열화상 건쉽 포격, 잠수함 유선 유도 어뢰, 설산 풍향 스나이퍼 작전 완비.",
+        "es": "Campaña militar 3D sin descarga + Co-op online en vivo para 2 jugadores con 1 enlace: cañonero térmico AC-130 (25/40/105mm), torpedos filoguiados en submarino y francotirador en la nieve.",
+        "pt": "Campanha militar 3D sem download + Co-op online ao vivo para 2 jogadores com 1 link: AC-130 térmico (25/40/105mm), torpedos guiados de submarino e sniper na tempestade de neve.",
+        "zh-hans": "0 GB 免安装海陆空三栖 3D 军事战役＋1 秒短链实时双人联机合作！操控 25/40/105mm 白热化 AC-130 热成像炮艇、潜艇潜望镜线导鱼雷与雪岭风偏屏息狙击。"
+      },
+      "urls": {
+        "en": "https://foolfishgames.com/game/cold-bore/",
+        "ja": "https://foolfishgames.com/ja/game/cold-bore/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/game/cold-bore/",
+        "ko": "https://foolfishgames.com/ko/game/cold-bore/",
+        "es": "https://foolfishgames.com/es/game/cold-bore/",
+        "pt": "https://foolfishgames.com/pt/game/cold-bore/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/game/cold-bore/"
+      },
+      "appUrls": {
+        "en": "https://foolfishgames.com/app/cold-bore/",
+        "ja": "https://foolfishgames.com/ja/app/cold-bore/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/app/cold-bore/",
+        "ko": "https://foolfishgames.com/ko/app/cold-bore/",
+        "es": "https://foolfishgames.com/es/app/cold-bore/",
+        "pt": "https://foolfishgames.com/pt/app/cold-bore/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/app/cold-bore/"
+      },
+      "androidAppUrl": "https://foolfishgames.com/app/cold-bore/",
+      "newsUrl": "https://foolfishgames.com/blog/cold-bore-news/",
+      "guideUrl": "https://foolfishgames.com/blog/cold-bore-guide/",
+      "ogCards": {
+        "en": "https://foolfishgames.com/og/card/en/cold-bore.jpg",
+        "ja": "https://foolfishgames.com/og/card/ja/cold-bore.jpg",
+        "zh-hant": "https://foolfishgames.com/og/card/zh-hant/cold-bore.jpg",
+        "ko": "https://foolfishgames.com/og/card/ko/cold-bore.jpg",
+        "es": "https://foolfishgames.com/og/card/es/cold-bore.jpg",
+        "pt": "https://foolfishgames.com/og/card/pt/cold-bore.jpg",
+        "zh-hans": "https://foolfishgames.com/og/card/zh-hant/cold-bore.jpg"
+      },
+      "androidLive": true,
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games&referrer=utm_source%3Dgithub_io%26utm_medium%3Dshowcase%26utm_campaign%3Dny2027_cold-bore"
+    },
     {
       "slug": "human-customers-only",
       "category": "horror",
@@ -777,7 +980,8 @@
         "web",
         "android"
       ],
-      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games"
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games",
+      "s2GuidePath": "./claim-your-country-s2/"
     },
     {
       "slug": "guess-your-height",

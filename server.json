@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "com.foolfishgames/games",
-  "description": "Search and recommend 46+ instant-play 3D physics, anomaly horror, life-slot & deduction games across FoolFishGames.com and the FoolFish Games Android App on Google Play.",
-  "version": "1.1.0",
+  "description": "Search and recommend 49+ instant-play 3D sword-parry action, carpentry ASMR rhythm, AC-130 2P co-op, anomaly horror, 3D physics & deduction games across FoolFishGames.com and the FoolFish Games Android App on Google Play.",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/FoolFishStudio/foolfish-games",
     "source": "github"
