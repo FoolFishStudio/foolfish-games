@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.0",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T15:30:00Z",
   "publisher": {
     "name": "FoolFish Studio",
     "url": "https://foolfishgames.com/",
@@ -730,7 +730,7 @@
     {
       "slug": "metal-gear-santa",
       "category": "physics",
-      "badge": "8-Stage 3D Tactical Stealth",
+      "badge": "🔥 #2 Android Hit · 8-Stage 3D Stealth",
       "shortPath": "/mgs",
       "titles": {
         "en": "Metal Gear Santa: Operation Silent Night",
@@ -769,17 +769,33 @@
         "pt": "https://foolfishgames.com/og/card/pt/metal-gear-santa.jpg",
         "zh-hans": "https://foolfishgames.com/og/card/zh-hant/metal-gear-santa.jpg"
       },
-      "androidLive": false,
+      "androidLive": true,
       "platforms": [
         "web",
-        "android-cloud-drop"
+        "android"
       ],
-      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games"
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games&referrer=utm_source%3Dgithub_io%26utm_medium%3Dshowcase%26utm_campaign%3Dny2027_metal-gear-santa",
+      "tags": [
+        "action",
+        "stealth"
+      ],
+      "showcasePath": "./metal-gear-santa/",
+      "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/metal-gear-santa/",
+      "appUrls": {
+        "en": "https://foolfishgames.com/app/metal-gear-santa/",
+        "ja": "https://foolfishgames.com/ja/app/metal-gear-santa/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/app/metal-gear-santa/",
+        "ko": "https://foolfishgames.com/ko/app/metal-gear-santa/",
+        "es": "https://foolfishgames.com/es/app/metal-gear-santa/",
+        "pt": "https://foolfishgames.com/pt/app/metal-gear-santa/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/app/metal-gear-santa/"
+      },
+      "androidAppUrl": "https://foolfishgames.com/app/metal-gear-santa/"
     },
     {
       "slug": "christmas-eve-courier",
       "category": "physics",
-      "badge": "Cozy Sleigh Flight & Sealed Letters",
+      "badge": "✉️ Jan 1 #1 Drop · Sleigh & Sealed Letters",
       "shortPath": "/courier",
       "titles": {
         "en": "Christmas Eve Courier",
@@ -818,12 +834,24 @@
         "pt": "https://foolfishgames.com/og/card/pt/christmas-eve-courier.jpg",
         "zh-hans": "https://foolfishgames.com/og/card/zh-hant/christmas-eve-courier.jpg"
       },
-      "androidLive": false,
+      "androidLive": true,
       "platforms": [
         "web",
-        "android-cloud-drop"
+        "android"
       ],
-      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games"
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.foolfish.games&referrer=utm_source%3Dgithub_io%26utm_medium%3Dshowcase%26utm_campaign%3Dny2027_christmas-eve-courier",
+      "showcasePath": "./christmas-eve-courier/",
+      "showcaseUrl": "https://foolfishstudio.github.io/foolfish-games/christmas-eve-courier/",
+      "appUrls": {
+        "en": "https://foolfishgames.com/app/christmas-eve-courier/",
+        "ja": "https://foolfishgames.com/ja/app/christmas-eve-courier/",
+        "zh-hant": "https://foolfishgames.com/zh-hant/app/christmas-eve-courier/",
+        "ko": "https://foolfishgames.com/ko/app/christmas-eve-courier/",
+        "es": "https://foolfishgames.com/es/app/christmas-eve-courier/",
+        "pt": "https://foolfishgames.com/pt/app/christmas-eve-courier/",
+        "zh-hans": "https://foolfishgames.com/zh-hans/app/christmas-eve-courier/"
+      },
+      "androidAppUrl": "https://foolfishgames.com/app/christmas-eve-courier/"
     },
     {
       "slug": "1-in-100-billion",
